@@ -1,0 +1,14 @@
+# Pre-registration section 28: tuned PPO (section 16.1 trial t02) in the blind and full regimes, seeds 0-29, 360 runs.
+# Same settings and iterations as campaign_algo_ppo.txt (lagged). <tier> <preset> <regime> <iters> <train_market.py args>
+V v2_medium_R1_kall blind 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+V v2_loose_R1_kall blind 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+V v2_tight_R1_kall blind 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+V v2_medium_R0_kall blind 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+V v2_loose_R0_kall blind 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+V v2_tight_R0_kall blind 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+V v2_medium_R1_kall full 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+V v2_loose_R1_kall full 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+V v2_tight_R1_kall full 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+V v2_medium_R0_kall full 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+V v2_loose_R0_kall full 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+V v2_tight_R0_kall full 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0

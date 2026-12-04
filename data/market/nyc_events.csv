@@ -1,0 +1,22 @@
+start_date,end_date,event_name,category,expected_demand_impact,verified,source_url
+2026-08-23,2026-08-29,US Open Tennis - Fan Week & Qualifying,sports,medium,yes,https://www.tennismajors.com/us-open-news/us-open-2026-dates-schedule-full-calendar-858738.html
+2026-08-30,2026-09-13,US Open Tennis - Main Draw (finals Sep 12-13),sports,high,yes,https://www.tennismajors.com/us-open-news/us-open-2026-dates-schedule-full-calendar-858738.html
+2026-09-07,2026-09-07,Labor Day (federal holiday),holiday,medium,yes,https://www.federalpay.org/holidays
+2026-09-10,2026-09-15,New York Fashion Week (CFDA official schedule),cultural,high,yes,https://cfda.com/news/view-the-preliminary-september-2026-official-nyfw-schedule/
+2026-09-11,2026-09-13,Rosh Hashanah (begins sundown Sep 11),observance,medium,yes,https://www.chabad.org/holidays/default_cdo/year/2026/jewish/holidays-2026.htm
+2026-09-20,2026-09-21,Yom Kippur (begins sundown Sep 20),observance,medium,yes,https://www.chabad.org/holidays/default_cdo/year/2026/jewish/holidays-2026.htm
+2026-09-22,2026-09-28,UN General Assembly 81 High-Level Week / General Debate,conference,high,yes,https://www.un.org/en/ga/81/meetings/
+2026-10-08,2026-10-11,New York Comic Con (Javits Center; 20th anniversary),conference,high,yes,https://fancons.com/events/info/28333/new-york-comic-con-2026
+2026-10-12,2026-10-12,Columbus Day / Indigenous Peoples' Day (federal holiday),holiday,low,yes,https://www.federalpay.org/holidays
+2026-10-29,2026-10-31,TCS NYC Marathon Expo (Javits Center),sports,medium,yes,https://www.travelandtourworld.com/news/article/c5t3553jbt9n/
+2026-10-31,2026-10-31,Village Halloween Parade,cultural,medium,yes,https://loving-newyork.com/village-halloween-parade-nyc/
+2026-11-01,2026-11-01,TCS New York City Marathon,sports,high,yes,https://www.findtherun.com/race/136022/2026-tcs-new-york-city-marathon
+2026-11-08,2026-11-08,Diwali,observance,low,yes,https://www.farmersalmanac.com/when-is-diwali
+2026-11-11,2026-11-11,Veterans Day (federal holiday),holiday,low,yes,https://www.federalpay.org/holidays
+2026-11-26,2026-11-26,Thanksgiving Day (federal holiday),holiday,high,yes,https://www.federalpay.org/holidays
+2026-11-26,2026-11-26,Macy's Thanksgiving Day Parade (100th annual),cultural,high,yes,https://www.marching.com/events/macys-thanksgiving-day-parade/
+2026-12-02,2026-12-02,Rockefeller Center Christmas Tree Lighting (high confidence; not yet officially confirmed),cultural,medium,yes,https://www.newyork.co.uk/rockefeller-center-christmas-tree-lighting-ceremony/
+2026-12-12,2026-12-12,SantaCon NYC,cultural,medium,yes,https://santacon.nyc/
+2026-12-25,2026-12-25,Christmas Day (federal holiday),holiday,high,yes,https://www.federalpay.org/holidays
+2026-12-26,2026-12-31,Christmas-to-New-Year holiday tourism week,holiday,high,yes,https://www.federalpay.org/holidays
+2026-12-31,2026-12-31,New Year's Eve - Times Square Ball Drop,cultural,high,yes,https://www.timessquarenyc.org/nye/nye-landing

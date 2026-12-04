@@ -1,0 +1,12 @@
+{
+  "beta_price": 0.00988,
+  "k": 1.0,
+  "sigma_robust_usd": 101.19,
+  "within_night_iqr_usd": 136.5,
+  "within_night_std_usd": 242.25,
+  "median_price_usd": 352.0,
+  "n_nights": 215,
+  "odds_ratio_per_100usd": 0.372321,
+  "source": "NYC comp-set daily snapshots, best available rate per hotel-night",
+  "rule": "beta_p = k / (IQR/1.349); k=1 -> one robust SD of price premium multiplies odds by e^-1"
+}

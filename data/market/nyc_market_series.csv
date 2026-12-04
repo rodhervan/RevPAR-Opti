@@ -1,0 +1,17 @@
+period,geography,occupancy_pct,adr_usd,revpar_usd,source_name,source_url
+2019,NYC,87.5,285.00,249.38,NYS Comptroller (OSC) "The Hotel Industry in New York City" July 2026 (CoStar-sourced),https://www.osc.ny.gov/files/reports/osdc/2026/pdf/nyc-hotel-industry-report-july-2026.pdf
+2020,NYC,44.1,144.00,63.50,NYS Comptroller (OSC) "The Hotel Industry in New York City" July 2026 (CoStar-sourced),https://www.osc.ny.gov/files/reports/osdc/2026/pdf/nyc-hotel-industry-report-july-2026.pdf
+2023,NYC,81.6,,,STR "Regional update: 2023 data and the year ahead" (search-snippet verified),https://str.com/data-insights-blog/regional-update-2023-data-and-year-ahead
+2023,NYC,,301.22,245.77,Bisnow citing STR (JLL report),https://www.bisnow.com/new-york/news/hotel/2023-nyc-hotels-jll-123130
+2024,NYC,84.2,,,NYS Comptroller (OSC) July 2026 report (CoStar-sourced),https://www.osc.ny.gov/files/reports/osdc/2026/pdf/nyc-hotel-industry-report-july-2026.pdf
+2024,NYC,84.3,,,CoStar full-year 2024 release via Asian Hospitality,https://www.asianhospitality.com/costar-u-s-hotels-post-record-adr-revpar-in-2024/
+2025,NYC,84.1,333.71,280.71,CoStar/STR full-year 2025 press release (also in OSC July 2026 report),https://www.costar.com/products/str-benchmark/resources/press-releases/us-hotels-report-first-full-year-occupancy-revpar
+2022-12,NYC,82.8,,,STR U.S. hotel performance for December 2022 via Hospitality Net,https://www.hospitalitynet.org/news/4114543.html
+2023-06,NYC,85.4,305.51,,STR U.S. hotel performance for June 2023 (search-snippet verified),https://str.com/press-release/str-us-hotel-performance-june-2023
+2023-12,NYC,86.6,,,STR U.S. hotel performance for December 2023 via Hospitality Net,https://www.hospitalitynet.org/news/4119998/us-hotel-performance-for-december-2023
+2024-12,NYC,87.9,,,STR/CoStar U.S. hotel performance for December 2024 via Hospitality Net,https://hospitalitynet.org/news/4125556.html
+2025-07,NYC,85.2,,,CoStar U.S. hotel performance for July 2025 via Hospitality Net,https://www.hospitalitynet.org/news/4128706.html
+2025-08,NYC,86.0,,,CoStar U.S. hotel performance for August 2025 via Hotel News Resource,https://www.hotelnewsresource.com/article138159.html
+2025-09,NYC,86.6,,,CoStar U.S. hotel performance for September 2025 via Hospitality Net,https://www.hospitalitynet.org/news/4129415.html
+2025-10,NYC,89.4,,,CoStar U.S. hotel performance for October 2025 via Hospitality Net,https://www.hospitalitynet.org/news/4129866.html
+2025-H1,Manhattan,82.3,310.51,255.51,PwC Manhattan Lodging Index H1 2025 via Hotel News Resource,https://www.hotelnewsresource.com/article138411.html

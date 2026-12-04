@@ -1,0 +1,3 @@
+# Fixed-customer evaluation of the tanh agents only (section 29, R4), CKPT_ROOT=checkpoints_opt_tanh
+v2_tight_R1_kall
+v2_tight_R0_kall

@@ -1,0 +1,12 @@
+# Markets for the fixed-customer evaluation and clairvoyant planner (pre-registration 15), one per line
+v2_medium_R1_kall
+v2_loose_R1_kall
+v2_tight_R1_kall
+v2_medium_R0_kall
+v2_loose_R0_kall
+v2_tight_R0_kall
+v2_medium_R1_x2
+v2_loose_R1_x2
+v2_medium_R0_x2
+v2_tight_R1_x2
+v2_medium_R1

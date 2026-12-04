@@ -1,0 +1,6 @@
+# Pre-registration section 29, advisor item O6: negative binomial arrivals (var = 1.18 x mean), informed 100 and
+# 150 rooms, reference PPO (section 14 settings), blind and lagged, seeds 0-29 (120 runs). <tier> <preset> <regime> <iters>
+N v2_medium_R1_kall_nb lagged 150
+N v2_medium_R1_kall_nb blind 150
+N v2_loose_R1_kall_nb lagged 150
+N v2_loose_R1_kall_nb blind 150

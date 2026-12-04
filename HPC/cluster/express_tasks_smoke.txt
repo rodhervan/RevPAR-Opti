@@ -1,0 +1,3 @@
+# Smoke test of the express bundle with offline learning (§16.7): one short BC and one short CQL run
+REVPAR_CKPT_ROOT=$HOME/scratch_express_smoke python scripts/train_market.py --preset v2_medium_R1_kall --regime lagged --algo bc --offline-data data/offline/v2_medium_R1_kall --iters 4 --updates-per-iter 20 --hidden 256,256 --run-dir smoke_bc
+REVPAR_CKPT_ROOT=$HOME/scratch_express_smoke python scripts/train_market.py --preset v2_medium_R1_kall --regime lagged --algo cql --offline-data data/offline/v2_medium_R1_kall --iters 4 --updates-per-iter 20 --hidden 256,256 --run-dir smoke_cql

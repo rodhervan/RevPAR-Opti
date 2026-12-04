@@ -1,0 +1,25 @@
+{
+  "params": {
+    "promo_prob": 0.028975496354798916,
+    "close_prob": 0.02397581035350181,
+    "stickiness": 0.05257783000795696,
+    "delta": 0.04657757543801022,
+    "sigma": 0.025606848517945358,
+    "arrivals_scale": 1.14189453125
+  },
+  "calibration_distance": 9.864189413055216,
+  "occupancy": 0.8313333333333333,
+  "calibration_keys": [
+    "share_unchanged",
+    "pct_q05",
+    "pct_q25",
+    "pct_q50",
+    "pct_q75",
+    "pct_q95",
+    "share_drop_gt20",
+    "share_rise_gt20"
+  ],
+  "draws": 120,
+  "episodes": 150,
+  "seed": 2026
+}

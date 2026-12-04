@@ -1,0 +1,96 @@
+{
+  "preset": "v2_tight_R0_kall",
+  "slot": "pace",
+  "episodes": 150,
+  "occupancy": 0.9152498333333333,
+  "calibration_moments": [
+    {
+      "moment": "share_unchanged",
+      "empirical": 0.07345454545454545,
+      "simulated": 0.0885678391959799
+    },
+    {
+      "moment": "pct_q05",
+      "empirical": -0.24027722772277224,
+      "simulated": -0.17515641231900025
+    },
+    {
+      "moment": "pct_q25",
+      "empirical": -0.08973362169633708,
+      "simulated": -0.09179100000000007
+    },
+    {
+      "moment": "pct_q50",
+      "empirical": 0.0,
+      "simulated": 0.06729924597365788
+    },
+    {
+      "moment": "pct_q75",
+      "empirical": 0.08307468704580623,
+      "simulated": 0.3670522082935681
+    },
+    {
+      "moment": "pct_q95",
+      "empirical": 0.3299780750036692,
+      "simulated": 0.800919895831547
+    },
+    {
+      "moment": "share_drop_gt20",
+      "empirical": 0.08218181818181818,
+      "simulated": 0.028894472361809045
+    },
+    {
+      "moment": "share_rise_gt20",
+      "empirical": 0.10821818181818182,
+      "simulated": 0.34861809045226133
+    }
+  ],
+  "holdout_moments": [
+    {
+      "moment": "IQR/median, leads 11-20 (mid-window, matched N=4)",
+      "empirical": 0.1503800217155266,
+      "simulated": 0.21640668188903905,
+      "tolerance": "within 35% of matched empirical",
+      "pass": false
+    },
+    {
+      "moment": "IQR/median, leads 0-2 vs mid-window",
+      "empirical": 0.17325800376647835,
+      "simulated": NaN,
+      "tolerance": "higher than mid-window",
+      "pass": false
+    },
+    {
+      "moment": "share of increases, pair ending at lead 14 (11-20 bucket)",
+      "empirical": 0.5524419535628503,
+      "simulated": 0.9532710280373832,
+      "tolerance": "0.50 to 0.70",
+      "pass": false
+    },
+    {
+      "moment": "median pct change inside 10 days",
+      "empirical": 0.0,
+      "simulated": -0.0022090000000002386,
+      "tolerance": "-0.05 to 0.02",
+      "pass": true
+    },
+    {
+      "moment": "sell-out / closure share",
+      "empirical": 0.04497098646034816,
+      "simulated": 0.3141891891891892,
+      "tolerance": "0.02 to 0.10 (re-based, see preregistration deviations)",
+      "pass": false
+    }
+  ],
+  "holdout_passed": 1,
+  "passthrough": {
+    "b": 0.05908586725534248,
+    "se": 0.043077689940349155,
+    "ci95": [
+      -0.02534640502774186,
+      0.14351813953842682
+    ],
+    "n": 12174,
+    "n_clusters": 150
+  }
+}

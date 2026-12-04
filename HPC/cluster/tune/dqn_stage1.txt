@@ -1,0 +1,42 @@
+# Stage 1 of the dqn search (pre-registration §16): 40 trials, seed 0.
+# Drawn by scripts/tune.py make (draw seed 20261019); t00 = current settings.
+t00 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.0005 --train-batch 32 --intensity 64 --n-step 1 --dueling 1 --atoms 1 --target-freq 500 --eps-steps 10000 --eps-final 0.05 --hidden 256,256
+t01 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 5.42e-05 --train-batch 256 --intensity 64 --n-step 1 --dueling 0 --atoms 51 --target-freq 500 --eps-steps 40000 --hidden 64,64
+t02 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 4.35e-05 --train-batch 1024 --intensity 16 --n-step 3 --dueling 1 --atoms 51 --target-freq 8000 --eps-steps 400000 --hidden 64,64
+t03 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 8.41e-05 --train-batch 1024 --intensity 64 --n-step 1 --dueling 1 --atoms 51 --target-freq 8000 --eps-steps 40000 --hidden 64,64
+t04 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 3.52e-05 --train-batch 1024 --intensity 64 --n-step 1 --dueling 0 --atoms 51 --target-freq 500 --eps-steps 40000 --hidden 64,64
+t05 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 3.46e-05 --train-batch 256 --intensity 32 --n-step 3 --dueling 1 --atoms 1 --target-freq 8000 --eps-steps 120000 --hidden 64,64
+t06 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000602 --train-batch 256 --intensity 32 --n-step 1 --dueling 1 --atoms 1 --target-freq 500 --eps-steps 40000 --hidden 128,128
+t07 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 6.61e-05 --train-batch 64 --intensity 8 --n-step 1 --dueling 1 --atoms 1 --target-freq 2000 --eps-steps 40000 --hidden 128,128
+t08 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000243 --train-batch 64 --intensity 32 --n-step 1 --dueling 1 --atoms 1 --target-freq 500 --eps-steps 40000 --hidden 256,256
+t09 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000133 --train-batch 1024 --intensity 64 --n-step 3 --dueling 1 --atoms 51 --target-freq 500 --eps-steps 120000 --hidden 128,128
+t10 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000932 --train-batch 256 --intensity 32 --n-step 1 --dueling 0 --atoms 51 --target-freq 500 --eps-steps 120000 --hidden 256,256
+t11 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000167 --train-batch 256 --intensity 16 --n-step 3 --dueling 0 --atoms 51 --target-freq 500 --eps-steps 120000 --hidden 128,128
+t12 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000289 --train-batch 1024 --intensity 16 --n-step 3 --dueling 1 --atoms 1 --target-freq 8000 --eps-steps 40000 --hidden 128,128
+t13 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000159 --train-batch 1024 --intensity 16 --n-step 3 --dueling 1 --atoms 1 --target-freq 500 --eps-steps 400000 --hidden 128,128
+t14 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 6.13e-05 --train-batch 1024 --intensity 64 --n-step 1 --dueling 0 --atoms 1 --target-freq 8000 --eps-steps 400000 --hidden 128,128
+t15 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000241 --train-batch 1024 --intensity 16 --n-step 1 --dueling 0 --atoms 51 --target-freq 500 --eps-steps 40000 --hidden 64,64
+t16 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000388 --train-batch 1024 --intensity 64 --n-step 3 --dueling 0 --atoms 1 --target-freq 8000 --eps-steps 40000 --hidden 64,64
+t17 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 6.89e-05 --train-batch 64 --intensity 32 --n-step 1 --dueling 1 --atoms 51 --target-freq 2000 --eps-steps 40000 --hidden 64,64
+t18 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000264 --train-batch 64 --intensity 8 --n-step 1 --dueling 0 --atoms 1 --target-freq 2000 --eps-steps 400000 --hidden 256,256
+t19 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 9.68e-05 --train-batch 64 --intensity 64 --n-step 3 --dueling 1 --atoms 1 --target-freq 500 --eps-steps 40000 --hidden 128,128
+t20 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 5.93e-05 --train-batch 1024 --intensity 8 --n-step 1 --dueling 1 --atoms 51 --target-freq 500 --eps-steps 120000 --hidden 64,64
+t21 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000111 --train-batch 64 --intensity 16 --n-step 1 --dueling 0 --atoms 1 --target-freq 500 --eps-steps 40000 --hidden 256,256
+t22 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 6.59e-05 --train-batch 64 --intensity 16 --n-step 3 --dueling 1 --atoms 51 --target-freq 8000 --eps-steps 400000 --hidden 128,128
+t23 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 6e-05 --train-batch 64 --intensity 8 --n-step 3 --dueling 1 --atoms 51 --target-freq 500 --eps-steps 400000 --hidden 128,128
+t24 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 8.83e-05 --train-batch 1024 --intensity 8 --n-step 1 --dueling 1 --atoms 51 --target-freq 8000 --eps-steps 120000 --hidden 256,256
+t25 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000179 --train-batch 64 --intensity 32 --n-step 1 --dueling 1 --atoms 1 --target-freq 8000 --eps-steps 400000 --hidden 64,64
+t26 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000269 --train-batch 64 --intensity 16 --n-step 1 --dueling 1 --atoms 1 --target-freq 2000 --eps-steps 120000 --hidden 256,256
+t27 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000641 --train-batch 1024 --intensity 16 --n-step 1 --dueling 0 --atoms 1 --target-freq 2000 --eps-steps 120000 --hidden 256,256
+t28 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.00044 --train-batch 256 --intensity 32 --n-step 1 --dueling 0 --atoms 1 --target-freq 500 --eps-steps 40000 --hidden 256,256
+t29 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 5.24e-05 --train-batch 64 --intensity 16 --n-step 3 --dueling 0 --atoms 1 --target-freq 8000 --eps-steps 120000 --hidden 128,128
+t30 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 5.11e-05 --train-batch 64 --intensity 64 --n-step 1 --dueling 1 --atoms 1 --target-freq 8000 --eps-steps 120000 --hidden 128,128
+t31 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 3.21e-05 --train-batch 1024 --intensity 64 --n-step 1 --dueling 0 --atoms 1 --target-freq 8000 --eps-steps 40000 --hidden 256,256
+t32 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 4.62e-05 --train-batch 64 --intensity 32 --n-step 1 --dueling 1 --atoms 1 --target-freq 2000 --eps-steps 40000 --hidden 256,256
+t33 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000503 --train-batch 1024 --intensity 16 --n-step 1 --dueling 1 --atoms 1 --target-freq 500 --eps-steps 120000 --hidden 64,64
+t34 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000163 --train-batch 256 --intensity 8 --n-step 1 --dueling 1 --atoms 1 --target-freq 500 --eps-steps 40000 --hidden 64,64
+t35 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.00047 --train-batch 64 --intensity 32 --n-step 3 --dueling 0 --atoms 51 --target-freq 8000 --eps-steps 40000 --hidden 128,128
+t36 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 3.51e-05 --train-batch 64 --intensity 32 --n-step 1 --dueling 0 --atoms 1 --target-freq 8000 --eps-steps 400000 --hidden 64,64
+t37 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000115 --train-batch 64 --intensity 32 --n-step 3 --dueling 0 --atoms 1 --target-freq 500 --eps-steps 40000 --hidden 128,128
+t38 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000729 --train-batch 1024 --intensity 64 --n-step 1 --dueling 1 --atoms 1 --target-freq 2000 --eps-steps 400000 --hidden 256,256
+t39 0 v2_medium_R1_kall lagged --iters 150 --algo dqn --fragment 30 --lr 0.000636 --train-batch 64 --intensity 64 --n-step 3 --dueling 1 --atoms 1 --target-freq 2000 --eps-steps 120000 --hidden 128,128

@@ -1,0 +1,23 @@
+# One task at a time (author, 2026-10-24), run by HPC/cluster/sequencer.sh. Steps not yet run can be
+# reordered or edited here (sync to the cluster afterwards). See HPC/RUN_TRACKER.md.
+# Re-ordered 2026-10-27: Â§17.2 submitted by hand ahead of DQN (done 10-28).
+# Re-planned 2026-10-28 (author): results cut-off extended to 2026-11-12; APPO and IMPALA cut; offline
+# learning (Â§16.7), the LSTM baseline (Â§17.4) and Â§18 run on the express partition as a separate channel
+# (HPC/cluster/express_chain.sh + express_queue.txt). The training partitions now serve DQN only.
+
+# 1. SAC and TQC (done)
+drained algo_sac,algo_tqc
+# 2. DQN (stage-3 campaign algo_dqn, manager 784893); lagged groups first (blind at nice 100)
+release 783512
+drained algo_dqn
+# 3. APPO, then IMPALA (§16.6), run after all (author, 2026-11-04; deviation logged). IMPALA starts when
+#    APPO's stage 3 has submitted everything and none of its tasks waits in the queue.
+run sbatch --parsable --export=ALL,SPACE=appo,LABEL=APPO,MAXQ=140,SBATCH_EXCLUDE=nodei-7 HPC/cluster/tune_pipeline.sh
+drained algo_appo
+run sbatch --parsable --export=ALL,SPACE=impala,LABEL=IMPALA,MAXQ=140,SBATCH_EXCLUDE=nodei-7 HPC/cluster/tune_pipeline.sh
+
+# 4. Pre-registration section 29 optional items (author, 2026-11-23: "ready to do"; launched automatically when
+#    the price-level campaign wtp has submitted everything and no training or tuning task waits in the queue).
+#    MAXQ 200 keeps all managers together under the 300-job per-user submit limit.
+drained wtp
+run cd ~/RevPAR-Opti-ALL && MAXQ=200 bash HPC/cluster/launch_optional.sh

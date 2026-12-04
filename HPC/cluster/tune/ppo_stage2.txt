@@ -1,0 +1,21 @@
+# Stage 2 of the ppo search: top 5 of stage 1 by validation profit (t29, t02, t10, t00, t04), seeds 1, 2, 3, 4.
+t29 1 v2_medium_R1_kall lagged --iters 150 --lr 0.000547 --entropy 0.000694 --train-batch 8000 --minibatch 128 --epochs 5 --clip 0.2 --lam 1.0 --hidden 128,128 --vf-share 1
+t29 2 v2_medium_R1_kall lagged --iters 150 --lr 0.000547 --entropy 0.000694 --train-batch 8000 --minibatch 128 --epochs 5 --clip 0.2 --lam 1.0 --hidden 128,128 --vf-share 1
+t29 3 v2_medium_R1_kall lagged --iters 150 --lr 0.000547 --entropy 0.000694 --train-batch 8000 --minibatch 128 --epochs 5 --clip 0.2 --lam 1.0 --hidden 128,128 --vf-share 1
+t29 4 v2_medium_R1_kall lagged --iters 150 --lr 0.000547 --entropy 0.000694 --train-batch 8000 --minibatch 128 --epochs 5 --clip 0.2 --lam 1.0 --hidden 128,128 --vf-share 1
+t02 1 v2_medium_R1_kall lagged --iters 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+t02 2 v2_medium_R1_kall lagged --iters 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+t02 3 v2_medium_R1_kall lagged --iters 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+t02 4 v2_medium_R1_kall lagged --iters 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+t10 1 v2_medium_R1_kall lagged --iters 150 --lr 0.000559 --entropy 0.00066 --train-batch 8000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+t10 2 v2_medium_R1_kall lagged --iters 150 --lr 0.000559 --entropy 0.00066 --train-batch 8000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+t10 3 v2_medium_R1_kall lagged --iters 150 --lr 0.000559 --entropy 0.00066 --train-batch 8000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+t10 4 v2_medium_R1_kall lagged --iters 150 --lr 0.000559 --entropy 0.00066 --train-batch 8000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+t00 1 v2_medium_R1_kall lagged --iters 150 --lr 0.0001 --entropy 0.005 --train-batch 8000 --minibatch 512 --epochs 30 --clip 0.3 --lam 1.0 --hidden 256,256 --vf-share 1
+t00 2 v2_medium_R1_kall lagged --iters 150 --lr 0.0001 --entropy 0.005 --train-batch 8000 --minibatch 512 --epochs 30 --clip 0.3 --lam 1.0 --hidden 256,256 --vf-share 1
+t00 3 v2_medium_R1_kall lagged --iters 150 --lr 0.0001 --entropy 0.005 --train-batch 8000 --minibatch 512 --epochs 30 --clip 0.3 --lam 1.0 --hidden 256,256 --vf-share 1
+t00 4 v2_medium_R1_kall lagged --iters 150 --lr 0.0001 --entropy 0.005 --train-batch 8000 --minibatch 512 --epochs 30 --clip 0.3 --lam 1.0 --hidden 256,256 --vf-share 1
+t04 1 v2_medium_R1_kall lagged --iters 75 --lr 0.000138 --entropy 0.000297 --train-batch 16000 --minibatch 256 --epochs 10 --clip 0.2 --lam 0.9 --hidden 128,128 --vf-share 0
+t04 2 v2_medium_R1_kall lagged --iters 75 --lr 0.000138 --entropy 0.000297 --train-batch 16000 --minibatch 256 --epochs 10 --clip 0.2 --lam 0.9 --hidden 128,128 --vf-share 0
+t04 3 v2_medium_R1_kall lagged --iters 75 --lr 0.000138 --entropy 0.000297 --train-batch 16000 --minibatch 256 --epochs 10 --clip 0.2 --lam 0.9 --hidden 128,128 --vf-share 0
+t04 4 v2_medium_R1_kall lagged --iters 75 --lr 0.000138 --entropy 0.000297 --train-batch 16000 --minibatch 256 --epochs 10 --clip 0.2 --lam 0.9 --hidden 128,128 --vf-share 0

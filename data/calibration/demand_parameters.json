@@ -1,0 +1,169 @@
+{
+  "source": {
+    "dataset": "Antonio, de Almeida & Nunes (2019), Data in Brief 22:41-49",
+    "file": "Data_Gathering/data/hotel_bookings.csv",
+    "rows_raw": 119390,
+    "rows_used": 117429,
+    "arrival_window": [
+      "2015-07-01",
+      "2017-08-31"
+    ]
+  },
+  "elasticity": {
+    "naive_ols": {
+      "pooled": {
+        "elasticity": 0.129,
+        "std_error": 0.053,
+        "n_cells": 1586,
+        "scope": "pooled"
+      },
+      "city": {
+        "elasticity": 0.008,
+        "std_error": 0.176,
+        "n_cells": 793,
+        "scope": "City Hotel"
+      },
+      "resort": {
+        "elasticity": 0.094,
+        "std_error": 0.092,
+        "n_cells": 793,
+        "scope": "Resort Hotel"
+      },
+      "note": "Sign-flipped by simultaneity (hotels price high on high-demand nights). Reported only as evidence of endogeneity; NOT usable for simulation."
+    },
+    "within_stay_night": {
+      "elasticity": -0.383,
+      "std_error": 0.035,
+      "n_cells": 11197,
+      "scope": "within stay-night (hotel x arrival_date FE)"
+    },
+    "note": "Use the within-stay-night estimate if negative and plausible; anchor the simulation sensitivity range to it and to the hotel-literature range (roughly -1 to -2)."
+  },
+  "lead_time_profile": {
+    "pooled": {
+      "0-1": 0.0771,
+      "2-3": 0.0318,
+      "4-7": 0.0496,
+      "8-14": 0.0586,
+      "15-30": 0.1002,
+      "31-60": 0.1432,
+      "61-90": 0.1063,
+      "90+": 0.4331
+    },
+    "City Hotel": {
+      "0-1": 0.0568,
+      "2-3": 0.0262,
+      "4-7": 0.0452,
+      "8-14": 0.0574,
+      "15-30": 0.1012,
+      "31-60": 0.1512,
+      "61-90": 0.1133,
+      "90+": 0.4486
+    },
+    "Resort Hotel": {
+      "0-1": 0.1174,
+      "2-3": 0.0428,
+      "4-7": 0.0583,
+      "8-14": 0.0609,
+      "15-30": 0.0983,
+      "31-60": 0.1275,
+      "61-90": 0.0925,
+      "90+": 0.4024
+    }
+  },
+  "cancellation": {
+    "overall": 0.3748,
+    "by_lead_bucket": {
+      "0-1": 0.0762,
+      "2-3": 0.1029,
+      "4-7": 0.1252,
+      "8-14": 0.2221,
+      "15-30": 0.316,
+      "31-60": 0.3661,
+      "61-90": 0.3967,
+      "90+": 0.5082
+    },
+    "by_deposit_type": {
+      "No Deposit": 0.2871,
+      "Non Refund": 0.9936,
+      "Refundable": 0.2222
+    }
+  },
+  "seasonality": {
+    "pooled": {
+      "monthly": {
+        "January": 0.629,
+        "February": 0.934,
+        "March": 1.045,
+        "April": 1.227,
+        "May": 1.259,
+        "June": 1.212,
+        "July": 0.903,
+        "August": 0.991,
+        "September": 1.16,
+        "October": 1.185,
+        "November": 0.744,
+        "December": 0.711
+      },
+      "day_of_week": {
+        "Monday": 1.069,
+        "Tuesday": 0.817,
+        "Wednesday": 0.935,
+        "Thursday": 1.123,
+        "Friday": 1.155,
+        "Saturday": 1.064,
+        "Sunday": 0.837
+      }
+    },
+    "City Hotel": {
+      "monthly": {
+        "January": 0.597,
+        "February": 0.862,
+        "March": 1.035,
+        "April": 1.244,
+        "May": 1.32,
+        "June": 1.313,
+        "July": 0.865,
+        "August": 0.96,
+        "September": 1.223,
+        "October": 1.214,
+        "November": 0.717,
+        "December": 0.651
+      },
+      "day_of_week": {
+        "Monday": 1.05,
+        "Tuesday": 0.802,
+        "Wednesday": 0.978,
+        "Thursday": 1.142,
+        "Friday": 1.237,
+        "Saturday": 0.973,
+        "Sunday": 0.818
+      }
+    },
+    "Resort Hotel": {
+      "monthly": {
+        "January": 0.694,
+        "February": 1.079,
+        "March": 1.065,
+        "April": 1.193,
+        "May": 1.136,
+        "June": 1.01,
+        "July": 0.979,
+        "August": 1.053,
+        "September": 1.033,
+        "October": 1.127,
+        "November": 0.799,
+        "December": 0.831
+      },
+      "day_of_week": {
+        "Monday": 1.107,
+        "Tuesday": 0.846,
+        "Wednesday": 0.849,
+        "Thursday": 1.087,
+        "Friday": 0.992,
+        "Saturday": 1.244,
+        "Sunday": 0.875
+      }
+    }
+  }
+}

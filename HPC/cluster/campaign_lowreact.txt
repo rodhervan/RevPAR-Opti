@@ -1,0 +1,9 @@
+# Campaign lowreact (pre-registration section 29, advisor item O1.1): informed 100- and 150-room markets (k = all)
+# with the matcher's partial adjustment solved for the NYC pass-through 0.047; reference PPO (section 14 settings),
+# blind, lagged and full, seeds 0-29. <tier> <preset> <regime> <iters>
+L v2_medium_R1_kall_lowreact lagged 150
+L v2_loose_R1_kall_lowreact lagged 150
+L v2_medium_R1_kall_lowreact blind 150
+L v2_loose_R1_kall_lowreact blind 150
+L v2_medium_R1_kall_lowreact full 150
+L v2_loose_R1_kall_lowreact full 150

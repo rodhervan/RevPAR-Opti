@@ -1,0 +1,34 @@
+# Robustness of the existing policies (pre-registration 18), evaluation only; one bundle, 4 CPUs per line.
+# Largest first. The constrained oracle (18.1) follows the limit block of its market on the same line.
+python scripts/robustness_eval.py --workers 4 --block level --preset v2_medium_R1_kall
+python scripts/robustness_eval.py --workers 4 --block level --preset v2_loose_R1_kall
+python scripts/robustness_eval.py --workers 4 --block level --preset v2_tight_R1_kall
+python scripts/robustness_eval.py --workers 4 --block level --preset v2_medium_R0_kall
+python scripts/robustness_eval.py --workers 4 --block level --preset v2_loose_R0_kall
+python scripts/robustness_eval.py --workers 4 --block level --preset v2_tight_R0_kall
+python scripts/robustness_eval.py --workers 4 --block limit --preset v2_medium_R1_kall && python scripts/robustness_eval.py --workers 4 --block oracle --preset v2_medium_R1_kall
+python scripts/robustness_eval.py --workers 4 --block limit --preset v2_loose_R1_kall
+python scripts/robustness_eval.py --workers 4 --block limit --preset v2_tight_R1_kall
+python scripts/robustness_eval.py --workers 4 --block limit --preset v2_medium_R0_kall
+python scripts/robustness_eval.py --workers 4 --block limit --preset v2_loose_R0_kall
+python scripts/robustness_eval.py --workers 4 --block limit --preset v2_tight_R0_kall && python scripts/robustness_eval.py --workers 4 --block oracle --preset v2_tight_R0_kall
+python scripts/robustness_eval.py --workers 4 --block trees --preset v2_medium_R1_kall
+python scripts/robustness_eval.py --workers 4 --block trees --preset v2_loose_R1_kall
+python scripts/robustness_eval.py --workers 4 --block trees --preset v2_tight_R1_kall
+python scripts/robustness_eval.py --workers 4 --block trees --preset v2_medium_R0_kall
+python scripts/robustness_eval.py --workers 4 --block trees --preset v2_loose_R0_kall
+python scripts/robustness_eval.py --workers 4 --block trees --preset v2_tight_R0_kall
+python scripts/robustness_eval.py --workers 4 --block missp --preset v2_medium_R1_x2 --source v2_medium_R1_kall
+python scripts/robustness_eval.py --workers 4 --block missp --preset v2_loose_R1_x2 --source v2_loose_R1_kall
+python scripts/robustness_eval.py --workers 4 --block missp --preset v2_medium_R0_x2 --source v2_medium_R0_kall
+python scripts/robustness_eval.py --workers 4 --block missp --preset v2_tight_R1_x2 --source v2_tight_R1_kall
+python scripts/robustness_eval.py --workers 4 --block missp --preset v2_medium_R1_kall --source v2_medium_R1_x2
+python scripts/robustness_eval.py --workers 4 --block missp --preset v2_loose_R1_kall --source v2_loose_R1_x2
+python scripts/robustness_eval.py --workers 4 --block missp --preset v2_medium_R0_kall --source v2_medium_R0_x2
+python scripts/robustness_eval.py --workers 4 --block missp --preset v2_tight_R1_kall --source v2_tight_R1_x2
+python scripts/robustness_eval.py --workers 4 --block mech --preset v2_medium_R1_kall
+python scripts/robustness_eval.py --workers 4 --block mech --preset v2_loose_R1_kall
+python scripts/robustness_eval.py --workers 4 --block mech --preset v2_tight_R1_kall
+python scripts/robustness_eval.py --workers 4 --block mech --preset v2_medium_R0_kall
+python scripts/robustness_eval.py --workers 4 --block mech --preset v2_loose_R0_kall
+python scripts/robustness_eval.py --workers 4 --block mech --preset v2_tight_R0_kall

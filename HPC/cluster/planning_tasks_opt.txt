@@ -1,0 +1,27 @@
+# Pre-registration section 29 (optional items): <preset> <policy> <info> <chunk> <chunks>; run with NIGHTS=200
+# R1.3 blind DLP (no rival prices), six base markets, one task each
+v2_medium_R1_kall dlp blind 0 1
+v2_medium_R0_kall dlp blind 0 1
+v2_loose_R1_kall dlp blind 0 1
+v2_loose_R0_kall dlp blind 0 1
+v2_tight_R1_kall dlp blind 0 1
+v2_tight_R0_kall dlp blind 0 1
+# O6 negative binomial markets: fair DLP (one task each) and fair SAA50-3p (8 blocks of 25 nights)
+v2_medium_R1_kall_nb dlp fair 0 1
+v2_loose_R1_kall_nb dlp fair 0 1
+v2_medium_R1_kall_nb saa50_3p fair 0 8
+v2_medium_R1_kall_nb saa50_3p fair 1 8
+v2_medium_R1_kall_nb saa50_3p fair 2 8
+v2_medium_R1_kall_nb saa50_3p fair 3 8
+v2_medium_R1_kall_nb saa50_3p fair 4 8
+v2_medium_R1_kall_nb saa50_3p fair 5 8
+v2_medium_R1_kall_nb saa50_3p fair 6 8
+v2_medium_R1_kall_nb saa50_3p fair 7 8
+v2_loose_R1_kall_nb saa50_3p fair 0 8
+v2_loose_R1_kall_nb saa50_3p fair 1 8
+v2_loose_R1_kall_nb saa50_3p fair 2 8
+v2_loose_R1_kall_nb saa50_3p fair 3 8
+v2_loose_R1_kall_nb saa50_3p fair 4 8
+v2_loose_R1_kall_nb saa50_3p fair 5 8
+v2_loose_R1_kall_nb saa50_3p fair 6 8
+v2_loose_R1_kall_nb saa50_3p fair 7 8

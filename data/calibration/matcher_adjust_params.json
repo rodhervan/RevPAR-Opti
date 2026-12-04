@@ -1,0 +1,35 @@
+{
+  "medium": {
+    "adjust": 0.053,
+    "reachable": true,
+    "passthrough": {
+      "b": 0.05462865653047306,
+      "se": 0.017621555668737413,
+      "ci95": [
+        0.020090407419747727,
+        0.08916690564119839
+      ],
+      "n": 15890,
+      "n_clusters": 150
+    },
+    "occupancy": 0.8599000000000001,
+    "target": 0.047
+  },
+  "loose": {
+    "adjust": 0.045,
+    "reachable": true,
+    "passthrough": {
+      "b": 0.0469520640390025,
+      "se": 0.018333979825139807,
+      "ci95": [
+        0.011017463581728476,
+        0.08288666449627652
+      ],
+      "n": 16540,
+      "n_clusters": 150
+    },
+    "occupancy": 0.6734238333333333,
+    "target": 0.047
+  },
+  "note": "pre-registration \u00a729, advisor item O1.1; learner slot = pace rule; nights 90000-90149"
+}

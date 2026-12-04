@@ -1,0 +1,14 @@
+# Campaign e38 (pre-registration section 26): market elasticity -0.383, six markets, blind and lagged, 30 seeds
+# <tier> <preset> <regime> <iters>
+E v2_medium_R1_e38 lagged 150
+E v2_loose_R1_e38 lagged 150
+E v2_tight_R1_e38 lagged 150
+E v2_medium_R0_e38 lagged 150
+E v2_loose_R0_e38 lagged 150
+E v2_tight_R0_e38 lagged 150
+E v2_medium_R1_e38 blind 150
+E v2_loose_R1_e38 blind 150
+E v2_tight_R1_e38 blind 150
+E v2_medium_R0_e38 blind 150
+E v2_loose_R0_e38 blind 150
+E v2_tight_R0_e38 blind 150

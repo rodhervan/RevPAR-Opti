@@ -1,0 +1,25 @@
+market,learner,seeds,mean,worst10,share_of_clairvoyant
+v2_medium_R1_kall,PPO no tune (§14),30,23556,14275,0.853
+v2_medium_R1_kall,PPO con memoria (LSTM),30,23672,14808,0.857
+v2_medium_R1_kall,PPO tune,30,23626,14346,0.856
+v2_medium_R1_kall,TQC,29,22668,14270,0.821
+v2_loose_R1_kall,PPO no tune (§14),30,28864,13678,0.847
+v2_loose_R1_kall,PPO con memoria (LSTM),30,28810,13244,0.845
+v2_loose_R1_kall,PPO tune,30,28887,13141,0.848
+v2_loose_R1_kall,TQC,26,27264,13286,0.8
+v2_tight_R1_kall,PPO no tune (§14),30,18764,14731,0.864
+v2_tight_R1_kall,PPO con memoria (LSTM),30,18945,15072,0.872
+v2_tight_R1_kall,PPO tune,30,18841,14637,0.868
+v2_tight_R1_kall,TQC,26,17210,13163,0.793
+v2_medium_R0_kall,PPO no tune (§14),30,22776,13221,0.792
+v2_medium_R0_kall,PPO con memoria (LSTM),30,23563,15165,0.82
+v2_medium_R0_kall,PPO tune,30,23657,15268,0.823
+v2_medium_R0_kall,TQC,27,22003,14870,0.766
+v2_loose_R0_kall,PPO no tune (§14),30,23258,12702,0.748
+v2_loose_R0_kall,PPO con memoria (LSTM),30,23625,12348,0.76
+v2_loose_R0_kall,PPO tune,30,23767,12872,0.765
+v2_loose_R0_kall,TQC,30,22048,11902,0.709
+v2_tight_R0_kall,PPO no tune (§14),30,19040,14738,0.862
+v2_tight_R0_kall,PPO con memoria (LSTM),30,19266,15471,0.872
+v2_tight_R0_kall,PPO tune,30,19289,15364,0.873
+v2_tight_R0_kall,TQC,28,17001,13357,0.769

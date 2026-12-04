@@ -1,0 +1,7 @@
+# Training budget (pre-registration 21): evaluation of every checkpoint, one task per market
+python scripts/budget_wide_eval.py --workers 3 --block budget --preset v2_medium_R1_kall
+python scripts/budget_wide_eval.py --workers 3 --block budget --preset v2_loose_R1_kall
+python scripts/budget_wide_eval.py --workers 3 --block budget --preset v2_tight_R1_kall
+python scripts/budget_wide_eval.py --workers 3 --block budget --preset v2_medium_R0_kall
+python scripts/budget_wide_eval.py --workers 3 --block budget --preset v2_loose_R0_kall
+python scripts/budget_wide_eval.py --workers 3 --block budget --preset v2_tight_R0_kall

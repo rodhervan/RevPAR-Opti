@@ -1,0 +1,185 @@
+{
+  "source": "NYC daily snapshots, best OTA rate per hotel-stay-snapshot",
+  "n_hotels": 71,
+  "n_pairs_total": 8479,
+  "comp_set": "8 nearest hotels by overall median price; min 4 observed",
+  "spec": {
+    "primary_lagged": "dlog ~ comp_dlog_lag + own_dlog_lag + hotel FE + night x pair FE + lead bucket; SE clustered by stay night",
+    "lagged_market_control": "dlog ~ comp_dlog_lag + mkt_dlog_lag + own_dlog_lag + hotel FE + lead bucket",
+    "contemporaneous": "dlog ~ comp_dlog + own_dlog_lag + hotel FE + night x pair FE (secondary; confounded by common shocks)"
+  },
+  "primary_lagged": {
+    "n": 4145,
+    "r2_within": 0.2531,
+    "n_clusters": 41,
+    "coef": {
+      "comp_dlog_lag": {
+        "b": 0.0346,
+        "se": 0.0531,
+        "t": 0.65,
+        "p": 0.5142,
+        "ci95": [
+          -0.0694,
+          0.1387
+        ],
+        "mde80": 0.1486
+      },
+      "own_dlog_lag": {
+        "b": -0.3681,
+        "se": 0.0193,
+        "t": -19.08,
+        "p": 0.0,
+        "ci95": [
+          -0.4059,
+          -0.3303
+        ],
+        "mde80": 0.054
+      }
+    }
+  },
+  "primary_lagged_winsorized": {
+    "n": 4061,
+    "r2_within": 0.2037,
+    "n_clusters": 41,
+    "coef": {
+      "comp_dlog_lag": {
+        "b": 0.0215,
+        "se": 0.0384,
+        "t": 0.56,
+        "p": 0.5756,
+        "ci95": [
+          -0.0538,
+          0.0968
+        ],
+        "mde80": 0.1075
+      },
+      "own_dlog_lag": {
+        "b": -0.2533,
+        "se": 0.0154,
+        "t": -16.49,
+        "p": 0.0,
+        "ci95": [
+          -0.2834,
+          -0.2232
+        ],
+        "mde80": 0.043
+      }
+    }
+  },
+  "lagged_market_control": {
+    "n": 4145,
+    "r2_within": 0.1835,
+    "n_clusters": 41,
+    "coef": {
+      "comp_dlog_lag": {
+        "b": 0.0893,
+        "se": 0.0501,
+        "t": 1.78,
+        "p": 0.0745,
+        "ci95": [
+          -0.0088,
+          0.1875
+        ],
+        "mde80": 0.1402
+      },
+      "own_dlog_lag": {
+        "b": -0.3531,
+        "se": 0.0197,
+        "t": -17.89,
+        "p": 0.0,
+        "ci95": [
+          -0.3918,
+          -0.3144
+        ],
+        "mde80": 0.0553
+      },
+      "mkt_dlog_lag": {
+        "b": 1.1005,
+        "se": 0.1518,
+        "t": 7.25,
+        "p": 0.0,
+        "ci95": [
+          0.803,
+          1.398
+        ],
+        "mde80": 0.425
+      }
+    }
+  },
+  "contemporaneous": {
+    "n": 4024,
+    "r2_within": 0.2326,
+    "n_clusters": 41,
+    "coef": {
+      "comp_dlog": {
+        "b": -0.1319,
+        "se": 0.0744,
+        "t": -1.77,
+        "p": 0.076,
+        "ci95": [
+          -0.2777,
+          0.0138
+        ],
+        "mde80": 0.2082
+      },
+      "own_dlog_lag": {
+        "b": -0.3707,
+        "se": 0.0205,
+        "t": -18.09,
+        "p": 0.0,
+        "ci95": [
+          -0.4108,
+          -0.3305
+        ],
+        "mde80": 0.0574
+      }
+    }
+  },
+  "by_lead": {
+    "lead_le_10": {
+      "n": 4078,
+      "r2_within": 0.2541,
+      "n_clusters": 40,
+      "coef": {
+        "comp_dlog_lag": {
+          "b": 0.0373,
+          "se": 0.0539,
+          "t": 0.69,
+          "p": 0.4891,
+          "ci95": [
+            -0.0683,
+            0.1428
+          ],
+          "mde80": 0.1508
+        },
+        "own_dlog_lag": {
+          "b": -0.3688,
+          "se": 0.0195,
+          "t": -18.94,
+          "p": 0.0,
+          "ci95": [
+            -0.4069,
+            -0.3306
+          ],
+          "mde80": 0.0545
+        }
+      }
+    },
+    "lead_gt_10": {
+      "n": 67,
+      "note": "too few stay nights in this subset (lead grid 1/3/7/14/30/60 within 38 snapshot days)",
+      "coef": {}
+    }
+  },
+  "per_hotel_lagged_slope": {
+    "n_hotels": 65,
+    "quantiles": {
+      "0.1": -0.107,
+      "0.25": 0.102,
+      "0.5": 0.373,
+      "0.75": 0.638,
+      "0.9": 0.885
+    },
+    "share_positive": 0.815
+  }
+}

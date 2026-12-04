@@ -1,0 +1,7 @@
+# Fixed-customer evaluation for campaign e38 (pre-registration section 26)
+v2_medium_R1_e38
+v2_loose_R1_e38
+v2_tight_R1_e38
+v2_medium_R0_e38
+v2_loose_R0_e38
+v2_tight_R0_e38

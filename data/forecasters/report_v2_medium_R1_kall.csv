@@ -1,0 +1,2 @@
+file,val_rmse_log_level,val_rmse_constant,preset,key,nights,minutes
+data/forecasters/5d55c74efa08.pt,0.08160606771707535,0.18048380315303802,v2_medium_R1_kall,5d55c74efa08,3000,0.2

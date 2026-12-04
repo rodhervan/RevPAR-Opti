@@ -1,0 +1,10 @@
+# Pre-registration section 29, advisor item O2.3: price-level factor 2.5 and 3.5, informed 100 and 150 rooms,
+# reference PPO (section 14 settings), blind and lagged, seeds 0-29 (240 runs). <tier> <preset> <regime> <iters>
+W v2_medium_R1_kall_w25 lagged 150
+W v2_medium_R1_kall_w25 blind 150
+W v2_loose_R1_kall_w25 lagged 150
+W v2_loose_R1_kall_w25 blind 150
+W v2_medium_R1_kall_w35 lagged 150
+W v2_medium_R1_kall_w35 blind 150
+W v2_loose_R1_kall_w35 lagged 150
+W v2_loose_R1_kall_w35 blind 150

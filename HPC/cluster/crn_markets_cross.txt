@@ -1,0 +1,9 @@
+# Fixed-customer evaluation, no planner (pre-registration section 29, addition of 2026-11-29), CKPT_ROOT=checkpoints_cross
+v2_medium_R1_kall_nu05th01
+v2_loose_R1_kall_nu05th01
+v2_medium_R1_kall_nu05th06
+v2_loose_R1_kall_nu05th06
+v2_medium_R1_kall_nu30th01
+v2_loose_R1_kall_nu30th01
+v2_medium_R1_kall_nu30th06
+v2_loose_R1_kall_nu30th06

@@ -1,0 +1,14 @@
+# Stage 3 of the ppo_lstm search (pre-registration §16): selected trial t24, seeds 0-29, 360 runs.
+#   <tier> <preset> <regime> <iters> <train_market.py args>
+S3 v2_medium_R1_kall lagged 150 --lr 0.000344 --entropy 0.00363 --train-batch 8000 --minibatch 512 --epochs 10 --clip 0.2 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 256 --max-seq-len 10
+S3 v2_loose_R1_kall lagged 150 --lr 0.000344 --entropy 0.00363 --train-batch 8000 --minibatch 512 --epochs 10 --clip 0.2 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 256 --max-seq-len 10
+S3 v2_tight_R1_kall lagged 150 --lr 0.000344 --entropy 0.00363 --train-batch 8000 --minibatch 512 --epochs 10 --clip 0.2 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 256 --max-seq-len 10
+S3 v2_medium_R0_kall lagged 150 --lr 0.000344 --entropy 0.00363 --train-batch 8000 --minibatch 512 --epochs 10 --clip 0.2 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 256 --max-seq-len 10
+S3 v2_loose_R0_kall lagged 150 --lr 0.000344 --entropy 0.00363 --train-batch 8000 --minibatch 512 --epochs 10 --clip 0.2 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 256 --max-seq-len 10
+S3 v2_tight_R0_kall lagged 150 --lr 0.000344 --entropy 0.00363 --train-batch 8000 --minibatch 512 --epochs 10 --clip 0.2 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 256 --max-seq-len 10
+S3 v2_medium_R1_kall blind 150 --lr 0.000344 --entropy 0.00363 --train-batch 8000 --minibatch 512 --epochs 10 --clip 0.2 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 256 --max-seq-len 10
+S3 v2_loose_R1_kall blind 150 --lr 0.000344 --entropy 0.00363 --train-batch 8000 --minibatch 512 --epochs 10 --clip 0.2 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 256 --max-seq-len 10
+S3 v2_tight_R1_kall blind 150 --lr 0.000344 --entropy 0.00363 --train-batch 8000 --minibatch 512 --epochs 10 --clip 0.2 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 256 --max-seq-len 10
+S3 v2_medium_R0_kall blind 150 --lr 0.000344 --entropy 0.00363 --train-batch 8000 --minibatch 512 --epochs 10 --clip 0.2 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 256 --max-seq-len 10
+S3 v2_loose_R0_kall blind 150 --lr 0.000344 --entropy 0.00363 --train-batch 8000 --minibatch 512 --epochs 10 --clip 0.2 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 256 --max-seq-len 10
+S3 v2_tight_R0_kall blind 150 --lr 0.000344 --entropy 0.00363 --train-batch 8000 --minibatch 512 --epochs 10 --clip 0.2 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 256 --max-seq-len 10

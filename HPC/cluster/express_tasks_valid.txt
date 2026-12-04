@@ -1,0 +1,13 @@
+# Validation of the trained markets (pre-registration 19), evaluation only; 1 CPU per line
+python scripts/validate_trained_markets.py --preset v2_medium_R1_kall --slot ppo
+python scripts/validate_trained_markets.py --preset v2_loose_R1_kall --slot ppo
+python scripts/validate_trained_markets.py --preset v2_tight_R1_kall --slot ppo
+python scripts/validate_trained_markets.py --preset v2_medium_R0_kall --slot ppo
+python scripts/validate_trained_markets.py --preset v2_loose_R0_kall --slot ppo
+python scripts/validate_trained_markets.py --preset v2_tight_R0_kall --slot ppo
+python scripts/validate_trained_markets.py --preset v2_medium_R1_kall --slot pace
+python scripts/validate_trained_markets.py --preset v2_loose_R1_kall --slot pace
+python scripts/validate_trained_markets.py --preset v2_tight_R1_kall --slot pace
+python scripts/validate_trained_markets.py --preset v2_medium_R0_kall --slot pace
+python scripts/validate_trained_markets.py --preset v2_loose_R0_kall --slot pace
+python scripts/validate_trained_markets.py --preset v2_tight_R0_kall --slot pace

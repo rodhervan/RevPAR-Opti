@@ -1,0 +1,3 @@
+# Tuning ablation (pre-registration section 29, advisor item R2.3, 2026-11-27): tuned PPO (trial t02) with ONE
+# setting put back to the reference value (lam 1.0); uninformed 100 rooms, lagged, seeds 0-29.
+A v2_medium_R0_kall lagged 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 1.0 --hidden 256,256 --vf-share 0

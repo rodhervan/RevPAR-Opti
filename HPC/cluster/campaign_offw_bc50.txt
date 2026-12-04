@@ -1,0 +1,5 @@
+# Offline learning from a wider log (pre-registration section 29, addition of 2026-11-29, advisor item R6):
+# BC from the equally informed DLP history with manager deviations of sd 50 USD, seeds 0-29;
+# settings as campaign_algo_bc.txt. <tier> <preset> <regime> <iters> <train_market.py args>
+S3 v2_medium_R1_kall lagged 200 --algo bc --offline-data data/offline_sd50/v2_medium_R1_kall --updates-per-iter 100 --hidden 256,256
+S3 v2_medium_R0_kall lagged 200 --algo bc --offline-data data/offline_sd50/v2_medium_R0_kall --updates-per-iter 100 --hidden 256,256

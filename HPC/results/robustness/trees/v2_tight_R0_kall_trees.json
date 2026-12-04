@@ -1,0 +1,12 @@
+{
+ "PPO": {
+  "decisions": 178600,
+  "r2_valid": 0.7143711637053806,
+  "rules": "|--- dias <= 20\n|   |--- rival <= 376\n|   |   |--- rival <= 342\n|   |   |   |--- value: [325]\n|   |   |--- rival >  342\n|   |   |   |--- value: [360]\n|   |--- rival >  376\n|   |   |--- rival <= 396\n|   |   |   |--- value: [379]\n|   |   |--- rival >  396\n|   |   |   |--- value: [399]\n|--- dias >  20\n|   |--- dias <= 24\n|   |   |--- libres <= 98\n|   |   |   |--- value: [421]\n|   |   |--- libres >  98\n|   |   |   |--- value: [440]\n|   |--- dias >  24\n|   |   |--- dias <= 26\n|   |   |   |--- value: [460]\n|   |   |--- dias >  26\n|   |   |   |--- value: [475]\n"
+ },
+ "PPO-tuned": {
+  "decisions": 179547,
+  "r2_valid": 0.38193664504608493,
+  "rules": "|--- rival <= 394\n|   |--- dias <= 12\n|   |   |--- rival <= 339\n|   |   |   |--- value: [321]\n|   |   |--- rival >  339\n|   |   |   |--- value: [365]\n|   |--- dias >  12\n|   |   |--- dias <= 20\n|   |   |   |--- value: [372]\n|   |   |--- dias >  20\n|   |   |   |--- value: [383]\n|--- rival >  394\n|   |--- libres <= 49\n|   |   |--- rival <= 413\n|   |   |   |--- value: [399]\n|   |   |--- rival >  413\n|   |   |   |--- value: [420]\n|   |--- libres >  49\n|   |   |--- dias <= 8\n|   |   |   |--- value: [370]\n|   |   |--- dias >  8\n|   |   |   |--- value: [395]\n"
+ }
+}

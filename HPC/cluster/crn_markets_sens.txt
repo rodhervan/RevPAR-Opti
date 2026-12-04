@@ -1,0 +1,11 @@
+# Fixed-customer evaluation, no planner (pre-registration section 29), CKPT_ROOT=checkpoints_sens
+v2_medium_R1_kall_nu05
+v2_loose_R1_kall_nu05
+v2_medium_R1_kall_th01
+v2_loose_R1_kall_th01
+v2_medium_R1_kall_th06
+v2_loose_R1_kall_th06
+v2_medium_R1_kall_bhalf
+v2_loose_R1_kall_bhalf
+v2_medium_R1_kall_b2
+v2_loose_R1_kall_b2

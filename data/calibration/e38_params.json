@@ -1,0 +1,81 @@
+{
+  "wtp_sigma_mult": 5.64,
+  "arrival_scale": 1.144,
+  "target_market_elasticity": -0.383,
+  "achieved_market_elasticity": -0.3828338458460524,
+  "occupancy_all_rules": 0.8446000000000001,
+  "occupancy_target": 0.841,
+  "calibration_distance": 36.55915243907859,
+  "calibration_moments": {
+    "share_unchanged": {
+      "empirical": 0.07345454545454545,
+      "simulated": 0.0942622950819672
+    },
+    "pct_q05": {
+      "empirical": -0.24027722772277224,
+      "simulated": -0.31963305586153645
+    },
+    "pct_q25": {
+      "empirical": -0.08973362169633708,
+      "simulated": -0.09179100000000018
+    },
+    "pct_q50": {
+      "empirical": 0.0,
+      "simulated": 0.0
+    },
+    "pct_q75": {
+      "empirical": 0.08307468704580623,
+      "simulated": 0.13324074413454373
+    },
+    "pct_q95": {
+      "empirical": 0.3299780750036692,
+      "simulated": 0.5724815687929536
+    },
+    "share_drop_gt20": {
+      "empirical": 0.08218181818181818,
+      "simulated": 0.09927140255009108
+    },
+    "share_rise_gt20": {
+      "empirical": 0.10821818181818182,
+      "simulated": 0.19672131147540983
+    }
+  },
+  "holdout": [
+    {
+      "moment": "IQR/median, leads 11-20 (mid-window, matched N=4)",
+      "empirical": 0.1503800217155266,
+      "simulated": 0.12496922929285798,
+      "tolerance": "within 35% of matched empirical",
+      "pass": true
+    },
+    {
+      "moment": "IQR/median, leads 0-2 vs mid-window",
+      "empirical": 0.17325800376647835,
+      "simulated": 0.11266197842527977,
+      "tolerance": "higher than mid-window",
+      "pass": false
+    },
+    {
+      "moment": "share of increases, pair ending at lead 14 (11-20 bucket)",
+      "empirical": 0.5524419535628503,
+      "simulated": 0.6267361111111112,
+      "tolerance": "0.50 to 0.70",
+      "pass": true
+    },
+    {
+      "moment": "median pct change inside 10 days",
+      "empirical": 0.0,
+      "simulated": -0.0013045062256216156,
+      "tolerance": "-0.05 to 0.02",
+      "pass": true
+    },
+    {
+      "moment": "sell-out / closure share",
+      "empirical": 0.04497098646034816,
+      "simulated": 0.065,
+      "tolerance": "0.02 to 0.10 (re-based, see preregistration deviations)",
+      "pass": true
+    }
+  ],
+  "note": "reported only; nothing tuned on the moments (pre-registration \u00a726, e38)"
+}

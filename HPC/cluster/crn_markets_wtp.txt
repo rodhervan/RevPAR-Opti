@@ -1,0 +1,5 @@
+# Fixed-customer evaluation, no planner (section 29, O2.3), CKPT_ROOT=checkpoints_wtp
+v2_medium_R1_kall_w25
+v2_loose_R1_kall_w25
+v2_medium_R1_kall_w35
+v2_loose_R1_kall_w35

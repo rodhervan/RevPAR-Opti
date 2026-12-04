@@ -1,0 +1,20 @@
+# §22 amendment (level_ext), §23 full-observation trees, §24 operating-envelope gate; 3 CPUs per line.
+# Gate tasks first (longest). The gate's comparison rows come from level_ext and the §18.2 level block.
+python scripts/gate_eval.py --workers 3 --preset v2_medium_R1_kall
+python scripts/gate_eval.py --workers 3 --preset v2_loose_R1_kall
+python scripts/gate_eval.py --workers 3 --preset v2_tight_R1_kall
+python scripts/gate_eval.py --workers 3 --preset v2_medium_R0_kall
+python scripts/gate_eval.py --workers 3 --preset v2_loose_R0_kall
+python scripts/gate_eval.py --workers 3 --preset v2_tight_R0_kall
+python scripts/robustness_eval.py --workers 3 --block level_ext --preset v2_medium_R1_kall
+python scripts/robustness_eval.py --workers 3 --block level_ext --preset v2_loose_R1_kall
+python scripts/robustness_eval.py --workers 3 --block level_ext --preset v2_tight_R1_kall
+python scripts/robustness_eval.py --workers 3 --block level_ext --preset v2_medium_R0_kall
+python scripts/robustness_eval.py --workers 3 --block level_ext --preset v2_loose_R0_kall
+python scripts/robustness_eval.py --workers 3 --block level_ext --preset v2_tight_R0_kall
+python scripts/robustness_eval.py --workers 3 --block trees --depths 2,3,4,5,6,8 --tree-features full --preset v2_medium_R1_kall
+python scripts/robustness_eval.py --workers 3 --block trees --depths 2,3,4,5,6,8 --tree-features full --preset v2_loose_R1_kall
+python scripts/robustness_eval.py --workers 3 --block trees --depths 2,3,4,5,6,8 --tree-features full --preset v2_tight_R1_kall
+python scripts/robustness_eval.py --workers 3 --block trees --depths 2,3,4,5,6,8 --tree-features full --preset v2_medium_R0_kall
+python scripts/robustness_eval.py --workers 3 --block trees --depths 2,3,4,5,6,8 --tree-features full --preset v2_loose_R0_kall
+python scripts/robustness_eval.py --workers 3 --block trees --depths 2,3,4,5,6,8 --tree-features full --preset v2_tight_R0_kall

@@ -1,0 +1,19 @@
+# Express bundles in order (HPC/cluster/express_chain.sh): <name> <task file> <cpus per task>
+offline_bc_cql HPC/cluster/express_tasks_offline.txt 4
+# Â§17.4 runs on the workstation from 2026-10-28 (scripts/wsl/run_174_local.sh). If it is paused, copy
+# data/forecasters/ and HPC/results/crn_planning/*/parts/*lstm* to Hypatia and uncomment these two lines:
+#lstm_forecasters HPC/cluster/express_tasks_fcast.txt 3
+#lstm_planners HPC/cluster/express_tasks_plan174.txt 1
+# Robustness of the existing policies (pre-registration 18), added 2026-10-30; tested on the workstation (3 nights, 2 seeds)
+robust18 HPC/cluster/express_tasks_robust.txt 4
+# Validation of the trained markets (pre-registration 19), added 2026-10-30; tested on the workstation (10 nights)
+valid19 HPC/cluster/express_tasks_valid.txt 1
+# Depth of the readable rules (pre-registration 20), added 2026-11-04; tested on a cluster node (2 nights)
+trees_depth HPC/cluster/express_tasks_trees_depth.txt 3
+# Training budget (pre-registration 21) and wider demand level (22), added 2026-11-04; tested on the workstation
+budget21 HPC/cluster/express_tasks_budget.txt 5
+budget21_eval HPC/cluster/express_tasks_budget_eval.txt 3
+# §22 amendment + §23 + §24 (added 2026-11-04; tested on a cluster node, 2 nights)
+ext2324 HPC/cluster/express_tasks_ext2324.txt 3
+wide22 HPC/cluster/express_tasks_wide.txt 5
+wide22_eval HPC/cluster/express_tasks_wide_eval.txt 3

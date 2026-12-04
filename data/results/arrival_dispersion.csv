@@ -1,0 +1,10 @@
+rows,nights,mean_per_night,dispersion
+"all bookings, one booking curve",777,26.065637065637066,3.007168089688855
+"all bookings, curve by month",777,26.065637065637066,2.585474252382015
+"without Groups segment, one curve",767,24.624511082138202,2.395015089254881
+"without Groups segment, curve by month",767,24.624511082138202,2.1361526913087565
+"without Groups segment, curve by month and weekday",767,24.624511082138202,1.6642346767290708
+"parties counted once, curve by month",767,20.0,1.275176709524017
+"parties counted once, curve by month and weekday",767,20.0,1.1784389350740505
+"simulator, instance volume (548 per night)",2000,547.853,1.5176271656247295
+simulator scaled to about 30 per night,2000,31.2515,0.17627545210004836

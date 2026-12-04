@@ -1,0 +1,115 @@
+{
+  "source": "NYC daily snapshots, best OTA rate per hotel-stay-snapshot",
+  "n_hotels": 71,
+  "n_snapshot_days": 38,
+  "n_hotel_stay_observations": 17196,
+  "price_changes_between_consecutive_observations": {
+    "n_pairs": 8479,
+    "share_unchanged": 0.07300389196839249,
+    "pct_change_quantiles": {
+      "0.05": -0.2386,
+      "0.25": -0.0851,
+      "0.5": 0.0,
+      "0.75": 0.0944,
+      "0.95": 0.3707
+    },
+    "share_drop_gt20pct": 0.07890081377520934,
+    "share_rise_gt20pct": 0.12430711168769902,
+    "abs_dlog_per_day_median": 0.0127,
+    "abs_dlog_per_day_p90": 0.068
+  },
+  "change_direction_by_lead_bucket_of_later_obs": {
+    "0-2": {
+      "n": 2189,
+      "median_pct_change": 0.0,
+      "share_up": 0.437,
+      "share_down": 0.474
+    },
+    "11-20": {
+      "n": 1333,
+      "median_pct_change": 0.0309,
+      "share_up": 0.565,
+      "share_down": 0.394
+    },
+    "21-45": {
+      "n": 515,
+      "median_pct_change": 0.0426,
+      "share_up": 0.61,
+      "share_down": 0.338
+    },
+    "3-5": {
+      "n": 1950,
+      "median_pct_change": 0.0,
+      "share_up": 0.468,
+      "share_down": 0.466
+    },
+    "46-75": {
+      "n": 554,
+      "median_pct_change": 0.0,
+      "share_up": 0.417,
+      "share_down": 0.46
+    },
+    "6-10": {
+      "n": 1938,
+      "median_pct_change": -0.0068,
+      "share_up": 0.422,
+      "share_down": 0.503
+    }
+  },
+  "change_direction_by_stay_dow": {
+    "weekday_stay": {
+      "median_pct_change": 0.0022,
+      "share_up": 0.491
+    },
+    "fri_sat_stay": {
+      "median_pct_change": 0.0,
+      "share_up": 0.477
+    }
+  },
+  "sellout_or_closure_proxy_share": 0.1386,
+  "sellout_proxy_definition": "stay observed at lead>=7 but never at lead<=3 (arrival passed)",
+  "within_night_dispersion_by_lead_bucket": {
+    "0-2": {
+      "n_nights": 38,
+      "median_iqr": 130.4,
+      "median_price": 261.5,
+      "iqr_over_median": 0.465
+    },
+    "11-20": {
+      "n_nights": 38,
+      "median_iqr": 135.8,
+      "median_price": 425.2,
+      "iqr_over_median": 0.368
+    },
+    "21-45": {
+      "n_nights": 38,
+      "median_iqr": 159.0,
+      "median_price": 462.5,
+      "iqr_over_median": 0.352
+    },
+    "3-5": {
+      "n_nights": 37,
+      "median_iqr": 137.0,
+      "median_price": 277.5,
+      "iqr_over_median": 0.434
+    },
+    "46-75": {
+      "n_nights": 38,
+      "median_iqr": 135.2,
+      "median_price": 361.8,
+      "iqr_over_median": 0.372
+    },
+    "6-10": {
+      "n_nights": 38,
+      "median_iqr": 124.1,
+      "median_price": 308.5,
+      "iqr_over_median": 0.43
+    },
+    "76-120": {
+      "n_nights": 38,
+      "median_iqr": 156.8,
+      "median_price": 362.5,
+      "iqr_over_median": 0.383
+    }
+  }
+}

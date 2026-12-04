@@ -1,0 +1,4 @@
+# Pre-registration section 29, advisor item R4: tanh-squashed Gaussian policy (--tanh), the two 60-room markets,
+# reference PPO settings otherwise, lagged, seeds 0-29 (60 runs). <tier> <preset> <regime> <iters> <train args>
+T v2_tight_R1_kall lagged 150 --tanh
+T v2_tight_R0_kall lagged 150 --tanh

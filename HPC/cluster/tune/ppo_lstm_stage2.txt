@@ -1,0 +1,21 @@
+# Stage 2 of the ppo_lstm search: top 5 of stage 1 by validation profit (t35, t17, t24, t22, t15), seeds 1, 2, 3, 4.
+t35 1 v2_medium_R1_kall lagged --iters 300 --lr 0.000576 --entropy 0.000444 --train-batch 4000 --minibatch 1024 --epochs 5 --clip 0.2 --lam 1.0 --hidden 128,128 --vf-share 1 --lstm --lstm-cell 32 --max-seq-len 30
+t35 2 v2_medium_R1_kall lagged --iters 300 --lr 0.000576 --entropy 0.000444 --train-batch 4000 --minibatch 1024 --epochs 5 --clip 0.2 --lam 1.0 --hidden 128,128 --vf-share 1 --lstm --lstm-cell 32 --max-seq-len 30
+t35 3 v2_medium_R1_kall lagged --iters 300 --lr 0.000576 --entropy 0.000444 --train-batch 4000 --minibatch 1024 --epochs 5 --clip 0.2 --lam 1.0 --hidden 128,128 --vf-share 1 --lstm --lstm-cell 32 --max-seq-len 30
+t35 4 v2_medium_R1_kall lagged --iters 300 --lr 0.000576 --entropy 0.000444 --train-batch 4000 --minibatch 1024 --epochs 5 --clip 0.2 --lam 1.0 --hidden 128,128 --vf-share 1 --lstm --lstm-cell 32 --max-seq-len 30
+t17 1 v2_medium_R1_kall lagged --iters 150 --lr 0.000139 --entropy 0.000457 --train-batch 8000 --minibatch 512 --epochs 20 --clip 0.3 --lam 1.0 --hidden 256,256 --vf-share 0 --lstm --lstm-cell 32 --max-seq-len 30
+t17 2 v2_medium_R1_kall lagged --iters 150 --lr 0.000139 --entropy 0.000457 --train-batch 8000 --minibatch 512 --epochs 20 --clip 0.3 --lam 1.0 --hidden 256,256 --vf-share 0 --lstm --lstm-cell 32 --max-seq-len 30
+t17 3 v2_medium_R1_kall lagged --iters 150 --lr 0.000139 --entropy 0.000457 --train-batch 8000 --minibatch 512 --epochs 20 --clip 0.3 --lam 1.0 --hidden 256,256 --vf-share 0 --lstm --lstm-cell 32 --max-seq-len 30
+t17 4 v2_medium_R1_kall lagged --iters 150 --lr 0.000139 --entropy 0.000457 --train-batch 8000 --minibatch 512 --epochs 20 --clip 0.3 --lam 1.0 --hidden 256,256 --vf-share 0 --lstm --lstm-cell 32 --max-seq-len 30
+t24 1 v2_medium_R1_kall lagged --iters 150 --lr 0.000344 --entropy 0.00363 --train-batch 8000 --minibatch 512 --epochs 10 --clip 0.2 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 256 --max-seq-len 10
+t24 2 v2_medium_R1_kall lagged --iters 150 --lr 0.000344 --entropy 0.00363 --train-batch 8000 --minibatch 512 --epochs 10 --clip 0.2 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 256 --max-seq-len 10
+t24 3 v2_medium_R1_kall lagged --iters 150 --lr 0.000344 --entropy 0.00363 --train-batch 8000 --minibatch 512 --epochs 10 --clip 0.2 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 256 --max-seq-len 10
+t24 4 v2_medium_R1_kall lagged --iters 150 --lr 0.000344 --entropy 0.00363 --train-batch 8000 --minibatch 512 --epochs 10 --clip 0.2 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 256 --max-seq-len 10
+t22 1 v2_medium_R1_kall lagged --iters 75 --lr 0.000474 --entropy 0.000102 --train-batch 16000 --minibatch 256 --epochs 5 --clip 0.3 --lam 0.9 --hidden 256,256 --vf-share 0 --lstm --lstm-cell 32 --max-seq-len 10
+t22 2 v2_medium_R1_kall lagged --iters 75 --lr 0.000474 --entropy 0.000102 --train-batch 16000 --minibatch 256 --epochs 5 --clip 0.3 --lam 0.9 --hidden 256,256 --vf-share 0 --lstm --lstm-cell 32 --max-seq-len 10
+t22 3 v2_medium_R1_kall lagged --iters 75 --lr 0.000474 --entropy 0.000102 --train-batch 16000 --minibatch 256 --epochs 5 --clip 0.3 --lam 0.9 --hidden 256,256 --vf-share 0 --lstm --lstm-cell 32 --max-seq-len 10
+t22 4 v2_medium_R1_kall lagged --iters 75 --lr 0.000474 --entropy 0.000102 --train-batch 16000 --minibatch 256 --epochs 5 --clip 0.3 --lam 0.9 --hidden 256,256 --vf-share 0 --lstm --lstm-cell 32 --max-seq-len 10
+t15 1 v2_medium_R1_kall lagged --iters 75 --lr 7.58e-05 --entropy 0.0278 --train-batch 16000 --minibatch 128 --epochs 5 --clip 0.3 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 64 --max-seq-len 30
+t15 2 v2_medium_R1_kall lagged --iters 75 --lr 7.58e-05 --entropy 0.0278 --train-batch 16000 --minibatch 128 --epochs 5 --clip 0.3 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 64 --max-seq-len 30
+t15 3 v2_medium_R1_kall lagged --iters 75 --lr 7.58e-05 --entropy 0.0278 --train-batch 16000 --minibatch 128 --epochs 5 --clip 0.3 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 64 --max-seq-len 30
+t15 4 v2_medium_R1_kall lagged --iters 75 --lr 7.58e-05 --entropy 0.0278 --train-batch 16000 --minibatch 128 --epochs 5 --clip 0.3 --lam 0.9 --hidden 256,256 --vf-share 1 --lstm --lstm-cell 64 --max-seq-len 30

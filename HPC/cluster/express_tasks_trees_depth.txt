@@ -1,0 +1,7 @@
+# Depth of the readable rules (pre-registration §20), evaluation only; one bundle, 3 CPUs per line.
+python scripts/robustness_eval.py --workers 3 --block trees --depths 2,3,4,5,6,8 --preset v2_medium_R1_kall
+python scripts/robustness_eval.py --workers 3 --block trees --depths 2,3,4,5,6,8 --preset v2_loose_R1_kall
+python scripts/robustness_eval.py --workers 3 --block trees --depths 2,3,4,5,6,8 --preset v2_tight_R1_kall
+python scripts/robustness_eval.py --workers 3 --block trees --depths 2,3,4,5,6,8 --preset v2_medium_R0_kall
+python scripts/robustness_eval.py --workers 3 --block trees --depths 2,3,4,5,6,8 --preset v2_loose_R0_kall
+python scripts/robustness_eval.py --workers 3 --block trees --depths 2,3,4,5,6,8 --preset v2_tight_R0_kall

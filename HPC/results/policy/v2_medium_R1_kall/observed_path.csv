@@ -1,0 +1,301 @@
+policy,t,left
+CQL (historial),1,0.09
+CQL (historial),2,0.14
+CQL (historial),3,0.19
+CQL (historial),4,0.23
+CQL (historial),5,0.28
+CQL (historial),6,0.33
+CQL (historial),7,0.37
+CQL (historial),8,0.41
+CQL (historial),9,0.44
+CQL (historial),10,0.47
+CQL (historial),11,0.51
+CQL (historial),12,0.54
+CQL (historial),13,0.56
+CQL (historial),14,0.59
+CQL (historial),15,0.62
+CQL (historial),16,0.64
+CQL (historial),17,0.67
+CQL (historial),18,0.69
+CQL (historial),19,0.71
+CQL (historial),20,0.74
+CQL (historial),21,0.76
+CQL (historial),22,0.79
+CQL (historial),23,0.81
+CQL (historial),24,0.84
+CQL (historial),25,0.86
+CQL (historial),26,0.89
+CQL (historial),27,0.91
+CQL (historial),28,0.94
+CQL (historial),29,0.97
+CQL (historial),30,1.0
+DLP justo,1,0.11
+DLP justo,2,0.17
+DLP justo,3,0.22
+DLP justo,4,0.265
+DLP justo,5,0.31
+DLP justo,6,0.36
+DLP justo,7,0.4
+DLP justo,8,0.44
+DLP justo,9,0.46
+DLP justo,10,0.49
+DLP justo,11,0.53
+DLP justo,12,0.55
+DLP justo,13,0.58
+DLP justo,14,0.61
+DLP justo,15,0.64
+DLP justo,16,0.66
+DLP justo,17,0.68
+DLP justo,18,0.71
+DLP justo,19,0.72
+DLP justo,20,0.75
+DLP justo,21,0.77
+DLP justo,22,0.8
+DLP justo,23,0.83
+DLP justo,24,0.85
+DLP justo,25,0.87
+DLP justo,26,0.9
+DLP justo,27,0.92
+DLP justo,28,0.94
+DLP justo,29,0.97
+DLP justo,30,1.0
+DQN,1,0.09
+DQN,2,0.13
+DQN,3,0.18
+DQN,4,0.22
+DQN,5,0.26
+DQN,6,0.3
+DQN,7,0.34
+DQN,8,0.37
+DQN,9,0.4
+DQN,10,0.43
+DQN,11,0.47
+DQN,12,0.5
+DQN,13,0.54
+DQN,14,0.58
+DQN,15,0.61
+DQN,16,0.64
+DQN,17,0.67
+DQN,18,0.7
+DQN,19,0.73
+DQN,20,0.76
+DQN,21,0.79
+DQN,22,0.82
+DQN,23,0.84
+DQN,24,0.87
+DQN,25,0.89
+DQN,26,0.91
+DQN,27,0.93
+DQN,28,0.95
+DQN,29,0.99
+DQN,30,1.0
+PPO no tune,1,0.12
+PPO no tune,2,0.16
+PPO no tune,3,0.21
+PPO no tune,4,0.25
+PPO no tune,5,0.3
+PPO no tune,6,0.36
+PPO no tune,7,0.41
+PPO no tune,8,0.45
+PPO no tune,9,0.49
+PPO no tune,10,0.53
+PPO no tune,11,0.57
+PPO no tune,12,0.61
+PPO no tune,13,0.64
+PPO no tune,14,0.68
+PPO no tune,15,0.71
+PPO no tune,16,0.74
+PPO no tune,17,0.76
+PPO no tune,18,0.79
+PPO no tune,19,0.81
+PPO no tune,20,0.84
+PPO no tune,21,0.86
+PPO no tune,22,0.88
+PPO no tune,23,0.9
+PPO no tune,24,0.92
+PPO no tune,25,0.94
+PPO no tune,26,0.95
+PPO no tune,27,0.96
+PPO no tune,28,0.98
+PPO no tune,29,0.99
+PPO no tune,30,1.0
+PPO tune,1,0.12
+PPO tune,2,0.17
+PPO tune,3,0.23
+PPO tune,4,0.29
+PPO tune,5,0.34
+PPO tune,6,0.39
+PPO tune,7,0.44
+PPO tune,8,0.48
+PPO tune,9,0.51
+PPO tune,10,0.55
+PPO tune,11,0.58
+PPO tune,12,0.62
+PPO tune,13,0.65
+PPO tune,14,0.68
+PPO tune,15,0.71
+PPO tune,16,0.74
+PPO tune,17,0.76
+PPO tune,18,0.79
+PPO tune,19,0.81
+PPO tune,20,0.84
+PPO tune,21,0.86
+PPO tune,22,0.88
+PPO tune,23,0.9
+PPO tune,24,0.92
+PPO tune,25,0.94
+PPO tune,26,0.95
+PPO tune,27,0.96
+PPO tune,28,0.98
+PPO tune,29,0.99
+PPO tune,30,1.0
+PPO-LSTM,1,0.1
+PPO-LSTM,2,0.15
+PPO-LSTM,3,0.2
+PPO-LSTM,4,0.25
+PPO-LSTM,5,0.29
+PPO-LSTM,6,0.34
+PPO-LSTM,7,0.39
+PPO-LSTM,8,0.42
+PPO-LSTM,9,0.46
+PPO-LSTM,10,0.5
+PPO-LSTM,11,0.53
+PPO-LSTM,12,0.56
+PPO-LSTM,13,0.6
+PPO-LSTM,14,0.63
+PPO-LSTM,15,0.66
+PPO-LSTM,16,0.69
+PPO-LSTM,17,0.72
+PPO-LSTM,18,0.74
+PPO-LSTM,19,0.77
+PPO-LSTM,20,0.8
+PPO-LSTM,21,0.83
+PPO-LSTM,22,0.86
+PPO-LSTM,23,0.88
+PPO-LSTM,24,0.91
+PPO-LSTM,25,0.93
+PPO-LSTM,26,0.95
+PPO-LSTM,27,0.97
+PPO-LSTM,28,0.99
+PPO-LSTM,29,1.0
+PPO-LSTM,30,1.0
+SAC,1,0.09
+SAC,2,0.14
+SAC,3,0.19
+SAC,4,0.23
+SAC,5,0.26
+SAC,6,0.3
+SAC,7,0.34
+SAC,8,0.37
+SAC,9,0.4
+SAC,10,0.43
+SAC,11,0.47
+SAC,12,0.5
+SAC,13,0.53
+SAC,14,0.57
+SAC,15,0.6
+SAC,16,0.63
+SAC,17,0.66
+SAC,18,0.68
+SAC,19,0.71
+SAC,20,0.74
+SAC,21,0.77
+SAC,22,0.8
+SAC,23,0.83
+SAC,24,0.85
+SAC,25,0.87
+SAC,26,0.9
+SAC,27,0.92
+SAC,28,0.95
+SAC,29,0.97
+SAC,30,1.0
+TQC,1,0.12
+TQC,2,0.15
+TQC,3,0.18
+TQC,4,0.21
+TQC,5,0.25
+TQC,6,0.28
+TQC,7,0.32
+TQC,8,0.35
+TQC,9,0.38
+TQC,10,0.4
+TQC,11,0.44
+TQC,12,0.47
+TQC,13,0.5
+TQC,14,0.53
+TQC,15,0.56
+TQC,16,0.58
+TQC,17,0.61
+TQC,18,0.64
+TQC,19,0.67
+TQC,20,0.7
+TQC,21,0.73
+TQC,22,0.76
+TQC,23,0.79
+TQC,24,0.82
+TQC,25,0.84
+TQC,26,0.87
+TQC,27,0.9
+TQC,28,0.93
+TQC,29,0.97
+TQC,30,1.0
+oráculo,1,0.11
+oráculo,2,0.17
+oráculo,3,0.225
+oráculo,4,0.28
+oráculo,5,0.33
+oráculo,6,0.38
+oráculo,7,0.43
+oráculo,8,0.46
+oráculo,9,0.49
+oráculo,10,0.53
+oráculo,11,0.56
+oráculo,12,0.59
+oráculo,13,0.62
+oráculo,14,0.66
+oráculo,15,0.69
+oráculo,16,0.71
+oráculo,17,0.74
+oráculo,18,0.76
+oráculo,19,0.79
+oráculo,20,0.81
+oráculo,21,0.835
+oráculo,22,0.86
+oráculo,23,0.88
+oráculo,24,0.9
+oráculo,25,0.91
+oráculo,26,0.93
+oráculo,27,0.95
+oráculo,28,0.97
+oráculo,29,0.99
+oráculo,30,1.0
+ritmo,1,0.26
+ritmo,2,0.3
+ritmo,3,0.34
+ritmo,4,0.38
+ritmo,5,0.43
+ritmo,6,0.46
+ritmo,7,0.5
+ritmo,8,0.53
+ritmo,9,0.55
+ritmo,10,0.58
+ritmo,11,0.6
+ritmo,12,0.63
+ritmo,13,0.65
+ritmo,14,0.67
+ritmo,15,0.69
+ritmo,16,0.71
+ritmo,17,0.72
+ritmo,18,0.74
+ritmo,19,0.76
+ritmo,20,0.78
+ritmo,21,0.79
+ritmo,22,0.82
+ritmo,23,0.84
+ritmo,24,0.86
+ritmo,25,0.88
+ritmo,26,0.9
+ritmo,27,0.92
+ritmo,28,0.95
+ritmo,29,0.98
+ritmo,30,1.0

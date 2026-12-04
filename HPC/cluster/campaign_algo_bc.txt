@@ -1,0 +1,8 @@
+# Offline learning (pre-registration 16.7): BC from the logged fair-DLP history, seeds 0-29
+#   <tier> <preset> <regime> <iters> <train_market.py args>
+S3 v2_medium_R1_kall lagged 200 --algo bc --offline-data data/offline/v2_medium_R1_kall --updates-per-iter 100 --hidden 256,256
+S3 v2_loose_R1_kall lagged 200 --algo bc --offline-data data/offline/v2_loose_R1_kall --updates-per-iter 100 --hidden 256,256
+S3 v2_tight_R1_kall lagged 200 --algo bc --offline-data data/offline/v2_tight_R1_kall --updates-per-iter 100 --hidden 256,256
+S3 v2_medium_R0_kall lagged 200 --algo bc --offline-data data/offline/v2_medium_R0_kall --updates-per-iter 100 --hidden 256,256
+S3 v2_loose_R0_kall lagged 200 --algo bc --offline-data data/offline/v2_loose_R0_kall --updates-per-iter 100 --hidden 256,256
+S3 v2_tight_R0_kall lagged 200 --algo bc --offline-data data/offline/v2_tight_R0_kall --updates-per-iter 100 --hidden 256,256

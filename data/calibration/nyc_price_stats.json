@@ -1,0 +1,31 @@
+{
+  "n_observations": 5259,
+  "snapshot_files": 11,
+  "best_rate_usd": {
+    "p5": 140.0,
+    "p25": 214.0,
+    "median": 300.0,
+    "p75": 423.0,
+    "p95": 865.0,
+    "p99": 1425.0
+  },
+  "dow_median_usd": {
+    "Monday": 276.0,
+    "Tuesday": 357.0,
+    "Wednesday": 322.0,
+    "Thursday": 258.0,
+    "Friday": 334.0,
+    "Saturday": 354.0,
+    "Sunday": 216.5
+  },
+  "dow_multiplier": {
+    "Friday": 1.113,
+    "Sunday": 0.722,
+    "Thursday": 0.86,
+    "Saturday": 1.18,
+    "Monday": 0.92,
+    "Wednesday": 1.073,
+    "Tuesday": 1.19
+  },
+  "note": "Best available rate = min across OTAs per (hotel, stay_date, snapshot_date); comp-set-wide distribution, NYC, Aug 2026 onward."
+}

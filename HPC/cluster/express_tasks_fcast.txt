@@ -1,0 +1,7 @@
+# Standalone LSTM forecasters (pre-registration 17.4), one per market (as HPC/cluster/train_forecaster.sh)
+OMP_NUM_THREADS=3 python scripts/train_forecaster.py --presets v2_medium_R1_kall
+OMP_NUM_THREADS=3 python scripts/train_forecaster.py --presets v2_loose_R1_kall
+OMP_NUM_THREADS=3 python scripts/train_forecaster.py --presets v2_tight_R1_kall
+OMP_NUM_THREADS=3 python scripts/train_forecaster.py --presets v2_medium_R0_kall
+OMP_NUM_THREADS=3 python scripts/train_forecaster.py --presets v2_loose_R0_kall
+OMP_NUM_THREADS=3 python scripts/train_forecaster.py --presets v2_tight_R0_kall

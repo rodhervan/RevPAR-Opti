@@ -1,0 +1,4 @@
+# Matched-model control (pre-registration 17.2): PPO (section 14 settings) trained against model-priced rivals, seeds 0-29
+#   <tier> <preset> <regime> <iters> <train_market.py args>
+S3 v2_medium_R0_kall lagged 150 --rivals model
+S3 v2_loose_R1_kall lagged 150 --rivals model

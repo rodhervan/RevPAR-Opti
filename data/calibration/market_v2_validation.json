@@ -1,0 +1,250 @@
+{
+  "params": {
+    "promo_prob": 0.029,
+    "close_prob": 0.024,
+    "stickiness": 0.053,
+    "delta": 0.047,
+    "sigma": 0.026,
+    "arrivals_scale": 1.0
+  },
+  "occupancy_all_rules": 0.8241,
+  "occupancy_target": 0.841,
+  "sellout_by_tightness": {
+    "loose": {
+      "capacity": 150,
+      "occupancy": 0.6456402083333334,
+      "sellout_share": 0.00625
+    },
+    "medium": {
+      "capacity": 100,
+      "occupancy": 0.8253125,
+      "sellout_share": 0.035416666666666666
+    },
+    "tight": {
+      "capacity": 60,
+      "occupancy": 0.9553477083333334,
+      "sellout_share": 0.45625
+    }
+  },
+  "calibration_moments": [
+    {
+      "moment": "share_unchanged",
+      "empirical": 0.07345454545454545,
+      "simulated": 0.07535460992907801
+    },
+    {
+      "moment": "pct_q05",
+      "empirical": -0.24027722772277224,
+      "simulated": -0.25086963007582685
+    },
+    {
+      "moment": "pct_q25",
+      "empirical": -0.08973362169633708,
+      "simulated": -0.09179100000000018
+    },
+    {
+      "moment": "pct_q50",
+      "empirical": 0.0,
+      "simulated": -4.959691399725186e-05
+    },
+    {
+      "moment": "pct_q75",
+      "empirical": 0.08307468704580623,
+      "simulated": 0.1081526911668026
+    },
+    {
+      "moment": "pct_q95",
+      "empirical": 0.3299780750036692,
+      "simulated": 0.5724815687929536
+    },
+    {
+      "moment": "share_drop_gt20",
+      "empirical": 0.08218181818181818,
+      "simulated": 0.07402482269503546
+    },
+    {
+      "moment": "share_rise_gt20",
+      "empirical": 0.10821818181818182,
+      "simulated": 0.18617021276595744
+    }
+  ],
+  "holdout_moments": [
+    {
+      "moment": "IQR/median, leads 11-20 (mid-window, matched N=4)",
+      "empirical": 0.1503800217155266,
+      "simulated": 0.1112705945309322,
+      "tolerance": "within 35% of matched empirical",
+      "pass": true
+    },
+    {
+      "moment": "IQR/median, leads 0-2 vs mid-window",
+      "empirical": 0.17325800376647835,
+      "simulated": 0.09758722253786817,
+      "tolerance": "higher than mid-window",
+      "pass": false
+    },
+    {
+      "moment": "share of increases, pair ending at lead 14 (11-20 bucket)",
+      "empirical": 0.5524419535628503,
+      "simulated": 0.6782006920415224,
+      "tolerance": "0.50 to 0.70",
+      "pass": true
+    },
+    {
+      "moment": "median pct change inside 10 days",
+      "empirical": 0.0,
+      "simulated": -0.02179404592281553,
+      "tolerance": "-0.05 to 0.02",
+      "pass": true
+    },
+    {
+      "moment": "sell-out / closure share",
+      "empirical": 0.04497098646034816,
+      "simulated": 0.035,
+      "tolerance": "0.02 to 0.10 (re-based, see preregistration deviations)",
+      "pass": true
+    }
+  ],
+  "gate_pass": false,
+  "empirical": {
+    "changes": {
+      "n_pairs": 6875,
+      "share_unchanged": 0.07345454545454545,
+      "pct_q05": -0.24027722772277224,
+      "pct_q25": -0.08973362169633708,
+      "pct_q50": 0.0,
+      "pct_q75": 0.08307468704580623,
+      "pct_q95": 0.3299780750036692,
+      "share_drop_gt20": 0.08218181818181818,
+      "share_rise_gt20": 0.10821818181818182,
+      "abs_dlog_per_day_median": 0.015630089245333482
+    },
+    "direction_by_bucket": {
+      "0-2": {
+        "n": 2031,
+        "median_pct": 0.0,
+        "share_up": 0.4204825209256524
+      },
+      "11-20": {
+        "n": 1249,
+        "median_pct": 0.026548672566371723,
+        "share_up": 0.5524419535628503
+      },
+      "3-5": {
+        "n": 1747,
+        "median_pct": 0.0,
+        "share_up": 0.44533485975958786
+      },
+      "6-10": {
+        "n": 1848,
+        "median_pct": -0.010430265448215847,
+        "share_up": 0.40584415584415584
+      }
+    },
+    "dispersion_by_bucket": {
+      "0-2": {
+        "n_samples": 10619,
+        "iqr_over_median": 0.17325800376647835
+      },
+      "11-20": {
+        "n_samples": 11445,
+        "iqr_over_median": 0.1503800217155266
+      },
+      "21-45": {
+        "n_samples": 11955,
+        "iqr_over_median": 0.13970588235294118
+      },
+      "3-5": {
+        "n_samples": 10369,
+        "iqr_over_median": 0.1625
+      },
+      "6-10": {
+        "n_samples": 11540,
+        "iqr_over_median": 0.16244239631336405
+      }
+    },
+    "sellout_share": 0.04497098646034816,
+    "dispersion_full_n": {
+      "0-2": {
+        "n_nights": 33,
+        "iqr_over_median": 0.4589041095890411
+      },
+      "11-20": {
+        "n_nights": 36,
+        "iqr_over_median": 0.3682836948517007
+      },
+      "21-45": {
+        "n_nights": 38,
+        "iqr_over_median": 0.3523835503047633
+      },
+      "3-5": {
+        "n_nights": 32,
+        "iqr_over_median": 0.43240790263293416
+      },
+      "6-10": {
+        "n_nights": 36,
+        "iqr_over_median": 0.4292102036464442
+      }
+    }
+  },
+  "simulated": {
+    "changes": {
+      "n_pairs": 2256,
+      "share_unchanged": 0.07535460992907801,
+      "pct_q05": -0.25086963007582685,
+      "pct_q25": -0.09179100000000018,
+      "pct_q50": -4.959691399725186e-05,
+      "pct_q75": 0.1081526911668026,
+      "pct_q95": 0.5724815687929536,
+      "share_drop_gt20": 0.07402482269503546,
+      "share_rise_gt20": 0.18617021276595744,
+      "abs_dlog_per_day_median": 0.02241160508431603
+    },
+    "direction_by_bucket": {
+      "0-2": {
+        "n": 543,
+        "median_pct": -0.02818830946567663,
+        "share_up": 0.30939226519337015
+      },
+      "11-20": {
+        "n": 578,
+        "median_pct": 0.13572952114005354,
+        "share_up": 0.6782006920415224
+      },
+      "3-5": {
+        "n": 561,
+        "median_pct": -0.004413120319000319,
+        "share_up": 0.40819964349376114
+      },
+      "6-10": {
+        "n": 574,
+        "median_pct": -0.02179404592281553,
+        "share_up": 0.3885017421602787
+      }
+    },
+    "dispersion_by_bucket": {
+      "0-2": {
+        "n_nights": 101,
+        "iqr_over_median": 0.09758722253786817
+      },
+      "11-20": {
+        "n_nights": 137,
+        "iqr_over_median": 0.1112705945309322
+      },
+      "21-45": {
+        "n_nights": 138,
+        "iqr_over_median": 0.055536162068971905
+      },
+      "3-5": {
+        "n_nights": 113,
+        "iqr_over_median": 0.08988238988666769
+      },
+      "6-10": {
+        "n_nights": 130,
+        "iqr_over_median": 0.09346326460182565
+      }
+    },
+    "sellout_share": 0.035
+  },
+  "note": "empirical dispersion uses nights with >= 15 hotels; simulated markets have 4 hotels, so IQR/median levels are not strictly comparable (the direction toward arrival is)"
+}

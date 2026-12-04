@@ -1,0 +1,23 @@
+# Campaign sens (pre-registration section 29): one factor at a time around the informed 100- and 150-room markets
+# (k = all), reference PPO with the section 14 settings, blind and lagged, seeds 0-29. <tier> <preset> <regime> <iters>
+# S = informed rival's signal noise (nu) and smoothing (theta); B = logit price coefficient (beta)
+S v2_medium_R1_kall_nu05 lagged 150
+S v2_medium_R1_kall_nu05 blind 150
+S v2_loose_R1_kall_nu05 lagged 150
+S v2_loose_R1_kall_nu05 blind 150
+S v2_medium_R1_kall_th01 lagged 150
+S v2_medium_R1_kall_th01 blind 150
+S v2_loose_R1_kall_th01 lagged 150
+S v2_loose_R1_kall_th01 blind 150
+S v2_medium_R1_kall_th06 lagged 150
+S v2_medium_R1_kall_th06 blind 150
+S v2_loose_R1_kall_th06 lagged 150
+S v2_loose_R1_kall_th06 blind 150
+B v2_medium_R1_kall_bhalf lagged 150
+B v2_medium_R1_kall_bhalf blind 150
+B v2_loose_R1_kall_bhalf lagged 150
+B v2_loose_R1_kall_bhalf blind 150
+B v2_medium_R1_kall_b2 lagged 150
+B v2_medium_R1_kall_b2 blind 150
+B v2_loose_R1_kall_b2 lagged 150
+B v2_loose_R1_kall_b2 blind 150

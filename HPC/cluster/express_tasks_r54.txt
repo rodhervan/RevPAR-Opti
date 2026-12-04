@@ -1,0 +1,26 @@
+# Pre-registration section 29, advisor item R5.4 (30 seeds): gate seeds 10-29 (3 CPUs) and capacity transfer of the
+# section 14 agents in fixed-customer mode. Run: sbatch HPC/cluster/express_bundle.sh r54 HPC/cluster/express_tasks_r54.txt 3
+python scripts/gate_eval.py --workers 3 --preset v2_tight_R1_kall --seeds 10-29
+python scripts/gate_eval.py --workers 3 --preset v2_medium_R1_kall --seeds 10-29
+python scripts/gate_eval.py --workers 3 --preset v2_loose_R1_kall --seeds 10-29
+python scripts/gate_eval.py --workers 3 --preset v2_tight_R0_kall --seeds 10-29
+python scripts/gate_eval.py --workers 3 --preset v2_medium_R0_kall --seeds 10-29
+python scripts/gate_eval.py --workers 3 --preset v2_loose_R0_kall --seeds 10-29
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_tight_R1_kall --regimes lagged --out data/results/x1_hpc30/v2_tight_R1_kall_lagged.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_tight_R1_kall --regimes blind --out data/results/x1_hpc30/v2_tight_R1_kall_blind.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_tight_R1_kall --regimes full --out data/results/x1_hpc30/v2_tight_R1_kall_full.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_medium_R1_kall --regimes lagged --out data/results/x1_hpc30/v2_medium_R1_kall_lagged.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_medium_R1_kall --regimes blind --out data/results/x1_hpc30/v2_medium_R1_kall_blind.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_medium_R1_kall --regimes full --out data/results/x1_hpc30/v2_medium_R1_kall_full.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_loose_R1_kall --regimes lagged --out data/results/x1_hpc30/v2_loose_R1_kall_lagged.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_loose_R1_kall --regimes blind --out data/results/x1_hpc30/v2_loose_R1_kall_blind.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_loose_R1_kall --regimes full --out data/results/x1_hpc30/v2_loose_R1_kall_full.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_tight_R0_kall --regimes lagged --out data/results/x1_hpc30/v2_tight_R0_kall_lagged.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_tight_R0_kall --regimes blind --out data/results/x1_hpc30/v2_tight_R0_kall_blind.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_tight_R0_kall --regimes full --out data/results/x1_hpc30/v2_tight_R0_kall_full.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_medium_R0_kall --regimes lagged --out data/results/x1_hpc30/v2_medium_R0_kall_lagged.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_medium_R0_kall --regimes blind --out data/results/x1_hpc30/v2_medium_R0_kall_blind.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_medium_R0_kall --regimes full --out data/results/x1_hpc30/v2_medium_R0_kall_full.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_loose_R0_kall --regimes lagged --out data/results/x1_hpc30/v2_loose_R0_kall_lagged.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_loose_R0_kall --regimes blind --out data/results/x1_hpc30/v2_loose_R0_kall_blind.csv
+python scripts/cross_eval.py --ckpt-root checkpoints_hpc30 --capacity-only --crn --agent-preset v2_loose_R0_kall --regimes full --out data/results/x1_hpc30/v2_loose_R0_kall_full.csv

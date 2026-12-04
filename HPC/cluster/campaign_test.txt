@@ -1,0 +1,5 @@
+# Test manifest for campaign_manager.sh (run with ARRAY=0-1 ITERS_OVERRIDE=2). The bogus line checks the repair path.
+A v2_medium_R1_kall blind 150
+A v2_medium_R1_kall lagged 150
+E v2_family lagged 300
+Z v2_bogus_preset blind 150

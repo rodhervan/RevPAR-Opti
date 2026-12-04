@@ -1,0 +1,3 @@
+# Fixed-customer evaluation, no planner (pre-registration section 29, O1.1), CKPT_ROOT=checkpoints_lowreact
+v2_medium_R1_kall_lowreact
+v2_loose_R1_kall_lowreact

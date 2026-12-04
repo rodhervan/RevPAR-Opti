@@ -1,0 +1,8 @@
+# Stage 3 of the ppo search (pre-registration §16): selected trial t02, seeds 0-29, 180 runs.
+#   <tier> <preset> <regime> <iters> <train_market.py args>
+S3 v2_medium_R1_kall lagged 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+S3 v2_loose_R1_kall lagged 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+S3 v2_tight_R1_kall lagged 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+S3 v2_medium_R0_kall lagged 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+S3 v2_loose_R0_kall lagged 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0
+S3 v2_tight_R0_kall lagged 75 --lr 0.000805 --entropy 0.000512 --train-batch 16000 --minibatch 128 --epochs 30 --clip 0.3 --lam 0.95 --hidden 256,256 --vf-share 0

@@ -1,0 +1,85 @@
+# 30-seed replication campaign on Hypatia (pre-registration §14). One line per configuration:
+#   <tier> <preset> <regime> <iters>
+# Every configuration is trained with seeds 0-29 and evaluated on nights 70000-70199.
+# Submitted in this order (most important first) by HPC/cluster/campaign_manager.sh.
+
+# A. Base market, k = all (staircase S2; X3 and the E1/E3 cells)
+A v2_medium_R1_kall blind 150
+A v2_medium_R1_kall lagged 150
+A v2_loose_R1_kall blind 150
+A v2_loose_R1_kall lagged 150
+A v2_tight_R1_kall blind 150
+A v2_tight_R1_kall lagged 150
+A v2_medium_R0_kall blind 150
+A v2_medium_R0_kall lagged 150
+A v2_loose_R0_kall blind 150
+A v2_loose_R0_kall lagged 150
+A v2_tight_R0_kall blind 150
+A v2_tight_R0_kall lagged 150
+A v2_medium_R1_kall full 150
+A v2_loose_R1_kall full 150
+A v2_tight_R1_kall full 150
+A v2_medium_R0_kall full 150
+A v2_loose_R0_kall full 150
+A v2_tight_R0_kall full 150
+
+# B. Realistic price sensitivity (X2) and realistic informed rival (X4) (staircase S3)
+B v2_medium_R1_x2 blind 150
+B v2_medium_R1_x2 lagged 150
+B v2_loose_R1_x2 blind 150
+B v2_loose_R1_x2 lagged 150
+B v2_medium_R0_x2 blind 150
+B v2_medium_R0_x2 lagged 150
+B v2_tight_R1_x2 blind 150
+B v2_tight_R1_x2 lagged 150
+B v2_medium_R1_x2late blind 150
+B v2_medium_R1_x2late lagged 150
+B v2_loose_R1_x2late blind 150
+B v2_loose_R1_x2late lagged 150
+B v2_medium_R1_kall_noisy blind 150
+B v2_medium_R1_kall_noisy lagged 150
+B v2_loose_R1_kall_noisy blind 150
+B v2_loose_R1_kall_noisy lagged 150
+B v2_medium_R1_kall_inv blind 150
+B v2_medium_R1_kall_inv lagged 150
+B v2_loose_R1_kall_inv blind 150
+B v2_loose_R1_kall_inv lagged 150
+
+# C. Pre-registered grid, k = 3 (staircase S1; §6)
+C v2_medium_R1 blind 150
+C v2_medium_R1 lagged 150
+C v2_medium_R1 full 150
+C v2_medium_R0 blind 150
+C v2_medium_R0 full 150
+C v2_tight_R1 blind 150
+C v2_tight_R1 full 150
+C v2_tight_R0 blind 150
+C v2_tight_R0 full 150
+C v2_loose_R1 blind 150
+C v2_loose_R1 full 150
+C v2_loose_R0 blind 150
+C v2_loose_R0 full 150
+C v2_medium_R1_sigma0 blind 150
+C v2_medium_R1_sigma0 full 150
+C v2_medium_R1_sigmahi blind 150
+C v2_medium_R1_sigmahi full 150
+
+# D. Decomposition (E2, E6), sensitivity (E5) and the H1 cell (§12)
+D v2_medium_R1 rms_only 150
+D v2_medium_R1 no_rms 150
+D v2_medium_R1 oracle 150
+D v2_loose_R1_kall rms_only 150
+D v2_loose_R1_kall no_rms 150
+D v2_loose_R1_kall oracle 150
+D v2_medium_R1_beta05 blind 150
+D v2_medium_R1_beta05 full 150
+D v2_medium_R1_wtplate blind 150
+D v2_medium_R1_wtplate full 150
+D v2_medium_R0_sigma0 blind 150
+D v2_medium_R0_sigma0 full 150
+
+# E. One agent across markets (X5, as specified) and its Resort-curve specialists
+E v2_medium_R1_resort lagged 150
+E v2_loose_R0_resort lagged 150
+E v2_family lagged 300
+E v2_family blind 300
